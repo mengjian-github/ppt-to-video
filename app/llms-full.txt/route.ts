@@ -8,7 +8,15 @@ export const dynamic = "force-static";
 // and the same frozen copy as llms.txt and the sitemap; nothing is written
 // here that the page does not already say.
 function inline(text: string | undefined | null): string {
-  return String(text ?? "").replace(/\s+/g, " ").trim();
+  return String(text ?? "")
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_m, label: string, target: string) => {
+      const href = /^https?:\/\//.test(target) ? target : absoluteSiteUrl(target);
+      return `${label} (${href})`;
+    })
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
+    .replace(/`([^`]+)`/g, "$1")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
 export async function GET(): Promise<Response> {

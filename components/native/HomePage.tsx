@@ -1,4 +1,4 @@
-import { Container, inline } from "@/components/Layout";
+import { Closing, Container, inline } from "@/components/Layout";
 import { SiteChrome } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "./registry";
@@ -32,6 +32,12 @@ export function HomePage({ content, config }: NativeRouteProps) {
       </section>
       <SectionList sections={c.sections} />
       <FaqList items={c.faq ?? []} />
+      <Closing
+        id="closing"
+        title="Turn your deck into a video"
+        line="Drop your PowerPoint file above and save a real MP4 without uploading it."
+        action={<a className="ss-btn ss-btn-primary" href="#pv-tool-root">Choose a deck</a>}
+      />
     </SiteChrome>
   );
 }
