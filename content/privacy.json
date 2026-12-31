@@ -35,6 +35,11 @@
       ]
     },
     {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    },
+    {
       "id": "what-we-keep",
       "title": "What the site does keep",
       "body": "The site itself needs a little information to serve the pages and take a payment. None of it is your deck.",
