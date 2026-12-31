@@ -18,27 +18,27 @@
       "steps": [
         {
           "title": "Read the deck in presentation order",
-          "body": "PPTX parsing happens in your browser: the slide list is read from the presentation's own relationships, so a deck whose slide IDs were reordered in PowerPoint still comes out in the order the presenter sees."
+          "body": "PPTX parsing happens in your browser, and the slide list is read from the presentation's own relationships, so the order the presenter sees is the order you get."
         },
         {
           "title": "Rebuild each slide at its stored geometry",
-          "body": "Boxes, shapes, lines, text runs and pictures are redrawn at their stored positions and sizes on a stage that keeps the deck's aspect ratio, with background fills and background images behind them. Text boxes keep their margins, alignment and wrapping, so a title sits where it sat in PowerPoint."
+          "body": "Boxes, shapes, text and pictures are redrawn at their stored positions and sizes on a stage that keeps the deck's aspect ratio, with background fills and images behind them."
         },
         {
           "title": "Check the filmstrip before you export",
-          "body": "Every slide appears in the filmstrip in order, and you can drag a thumbnail to move it or reorder a slide you changed your mind about. Nothing is encoded until you press Export, so a wrong order costs nothing to fix."
+          "body": "Slides appear in order and a thumbnail can be dragged to reorder. Nothing is encoded until you press Export, so a wrong order costs nothing to fix."
         },
         {
           "title": "Set slide timings and add narration audio",
-          "body": "Each slide gets its own timing in seconds; slides default to 3. If you have recorded a voice track on your own device, attach it as the narration audio, and the voice is cut to the slides in the order you set."
+          "body": "Each slide gets its own timing in seconds and slides default to 3. Attach a voice track recorded on your own device and it is cut to the slides in the order you set."
         },
         {
           "title": "Encode the frames in the browser and save the MP4",
-          "body": "Browser video encoding uses the encoder your browser already contains: each slide becomes H.264 frames, narration becomes AAC audio, and a local muxer writes both into one MP4. A deck with no audio is saved with a video track only. The [WebCodecs API](https://developer.mozilla.org/en-US/docs/Web/API/WebCodecs_API) is the browser interface that makes this possible."
+          "body": "Your browser's own encoder makes H.264 frames, narration becomes AAC audio, and a local muxer writes both into one MP4. A deck with no audio is saved with a video track only. The [WebCodecs API](https://developer.mozilla.org/en-US/docs/Web/API/WebCodecs_API) is the browser interface behind it."
         },
         {
           "title": "Verify, cancel, or try again",
-          "body": "A progress bar shows each slide as it is encoded, with a cancel button that stops the job cleanly and a retry button that starts it again. When the file is ready, Ppt to Video decodes its own output and checks the frame count, duration, image dimensions and audio track before it offers the download. Edit a slide, a timing or the file afterwards and the previous download link is invalidated at once, so no stale video can be saved by mistake."
+          "body": "Progress shows each slide as it encodes, with cancel and retry. Before the download appears, the output is decoded and its frame count, duration, dimensions and audio checked; editing a slide or timing invalidates the old link at once."
         }
       ]
     },
@@ -49,21 +49,21 @@
       "items": [
         {
           "title": "A duration you chose",
-          "body": "The length of the video is the sum of the slide timings you set in the filmstrip, so a 10-slide lesson at 6 seconds each runs exactly one minute of finished ppt to video."
+          "body": "The video runs for the sum of the slide timings you set: a 10-slide lesson at 6 seconds each is exactly one minute of finished ppt to video."
         }
       ],
       "steps": [
         {
           "title": "What the video is good for",
-          "body": "A lecture you want students to watch before class, a supplier briefing emailed as a single attachment, a slide set played on a projector that has no PowerPoint, or a clip dropped into a learning platform. None of these need an animation; they need the slides, in order, with your voice over them."
+          "body": "A lecture to watch before class, a briefing emailed as one attachment, a deck on a projector with no PowerPoint, or a clip in a learning platform: the slides, in order, with your voice over them."
         },
         {
           "title": "Narration, recorded where you sit",
-          "body": "No microphone is built into this page and no synthetic voice is offered. Record on your phone, a headset or a desk microphone, save it as an MP3, M4A or WAV file, and attach it when you export. Ppt to Video trims or pads the track to the total slide time you set, encodes it as AAC and pairs it with the H.264 picture frames."
+          "body": "No microphone or synthetic voice is built in. Record an MP3, M4A or WAV on any device and attach it; it is trimmed or padded to the total slide time and encoded as AAC."
         },
         {
           "title": "Sizes it comes out at",
-          "body": "The free export writes a 720p frame, which suits a classroom screen or a shared link. The paid plans write 1080p and 4K frames of the same slides, useful when a deck is projected in a hall or shown on a large television. The slide layout does not change between them; only the pixel dimensions of each encoded frame do."
+          "body": "The free export writes 720p; the paid plans write 1080p and 4K of the same slides. The layout does not change, only the pixel dimensions."
         }
       ]
     },
@@ -74,7 +74,7 @@
       "steps": [
         {
           "title": "Reading the result back",
-          "body": "Download the file and check the three things that matter: it plays to the end, the length matches the timing sum, and the last slide is visible as the final frame. If any of those is off, reopen the page, check the filmstrip order and the per-slide seconds, then export once more."
+          "body": "Download and check three things: it plays to the end, the length matches the timing sum, and the last slide is the final frame. If not, check the filmstrip order and the slide seconds, then export once more."
         }
       ]
     },
@@ -85,7 +85,7 @@
       "items": [
         {
           "title": "No queue, no per-run cost to the owner",
-          "body": "Rendering starts when you press Export and finishes when your own machine finishes. Since no server does the work, the ppt to video job never waits behind anyone, and the free tier still gives three real exports a month without a watermark."
+          "body": "Rendering starts when you press Export and finishes when your own machine finishes, so the ppt to video job never waits behind anyone."
         }
       ]
     },
@@ -184,11 +184,11 @@
       "items": [
         {
           "title": "Pro",
-          "body": "$9 a month, or $90 a year: 1080p, a priority encode, decks up to 100 slides, 60 exports a month and a commercial use licence. The first month is $3 for new customers. A batch queue lets you line up several decks and let them run."
+          "body": "$9 a month, or $90 a year, $3 first month for new customers: 1080p, a priority encode, decks up to 100 slides, 60 exports a month, a batch queue and a commercial use licence."
         },
         {
           "title": "Studio",
-          "body": "$19 a month, or $190 a year: 4K, decks up to 300 slides, 200 exports a month, a larger batch queue, a saved project library that keeps timings and narration on this device, and priority email support. The encode still runs on your machine, exactly as the free export does."
+          "body": "$19 a month, or $190 a year: 4K, decks up to 300 slides, 200 exports a month, a larger batch queue, a saved project library on this device and priority email support."
         }
       ]
     },
@@ -286,27 +286,27 @@
       "steps": [
         {
           "title": "Flatten anything exotic",
-          "body": "Right-click a SmartArt diagram, chart or grouped illustration and choose Paste as Picture. A bitmap travels perfectly; the live object is the part that gets flagged. WordArt, 3D rotation and glow effects can also be pasted as images if the look matters more than the editability."
+          "body": "Paste SmartArt, charts and grouped illustrations as pictures: the bitmap travels perfectly, the live object gets flagged."
         },
         {
           "title": "Embed, never link",
-          "body": "A photograph inserted from a cloud drive or a network folder is a link, not a file, and the link breaks the moment the deck opens on another machine. In PowerPoint use Picture from File, or the Insert Pictures dialog's option to embed the source, so each image travels inside the .pptx."
+          "body": "Insert pictures from a file so each image travels inside the .pptx; a linked cloud photo breaks on another machine."
         },
         {
           "title": "Give every slide a flat background",
-          "body": "Solid fills, gradient fills and a single background picture convert exactly. Patterned fills, texture tiles and watermarks on the slide master can be dropped. If a background is a design element rather than content, paint it as one full-bleed photograph instead."
+          "body": "Solid, gradient and single-picture backgrounds convert exactly; patterned fills and master watermarks can be dropped."
         },
         {
           "title": "Check the typeface you picked",
-          "body": "A typeface that came with Office, such as Calibri, Arial, Georgia or Segoe UI, is present on nearly every machine. A downloaded display font is not, and will be swapped for a default. If the wording must look identical, set the headline text in one of the standard faces or paste it as a picture."
+          "body": "Office faces such as Calibri, Arial or Georgia are on nearly every machine; a downloaded display font is swapped for a default."
         },
         {
           "title": "Save as .pptx, not .ppt",
-          "body": "The older .ppt container is not read here. In PowerPoint choose Save As and pick PowerPoint Presentation (.pptx); the 2007-and-later format keeps your layout intact. Do the same in Keynote or LibreOffice if the file started there."
+          "body": "In PowerPoint choose Save As and pick PowerPoint Presentation (.pptx); do the same in Keynote or LibreOffice if the file started there."
         },
         {
           "title": "Trim the edges of the deck",
-          "body": "Delete hidden slides, note-only slides and empty back covers before exporting: each one still costs seconds of video. Renumber nothing by hand, because the tool already reads the real presentation order regardless of the numbers."
+          "body": "Delete hidden, note-only and empty back-cover slides: each one still costs seconds of video."
         }
       ]
     },
@@ -317,19 +317,19 @@
       "items": [
         {
           "title": "A lecturer with a term of decks",
-          "body": "Set each slide's seconds, record one voice track per lecture, export once and post the MP4 to the course site. The free tier takes fifteen slides at a time; Pro stretches to a hundred and a batch queue lines several weeks of files up together."
+          "body": "Set the seconds, record one voice track per lecture, export and post the MP4. The free tier takes 15 slides at a time; Pro stretches to 100 with a batch queue."
         },
         {
           "title": "A consultant sending a proposal",
-          "body": "A client will open an MP4 on a phone long before they open a .pptx. Exporting locally keeps the pricing tables and the client's name out of any vendor's storage, which is the reason most of these decks never get sent to a cloud converter."
+          "body": "A client opens an MP4 on a phone long before a .pptx, and exporting locally keeps the client's name out of any vendor's storage."
         },
         {
           "title": "A conference speaker with a hall projector",
-          "body": "Projector laptops often carry an old copy of PowerPoint or none at all. An MP4 at 1080p plays from any video app; the speaker keeps a copy that does not depend on the venue's software."
+          "body": "Venue laptops often carry an old PowerPoint or none at all; a 1080p MP4 plays from any video app."
         },
         {
           "title": "A student finishing a group project",
-          "body": "No account, no email, no card. Drop the shared deck, pull each slide's timing to match the narration the group recorded on a phone, and save the finished file straight to the disk."
+          "body": "No account, no email, no card: drop the shared deck, set the timings to the group's narration and save the file to disk."
         }
       ]
     }
