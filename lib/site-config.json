@@ -1755,6 +1755,8 @@
     }
   ],
   "footerNote": "Ppt to Video is an independent tool and is not affiliated with, endorsed by or sponsored by Microsoft; PowerPoint is a Microsoft product. Decks, narration and the MP4 stay on your device — nothing you load is uploaded or kept.",
+  "contactEmail": "hello@ppttovideo.net",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-62X0WJB1G2",
     "clarity": "100wu1l1zws",
