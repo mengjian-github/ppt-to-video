@@ -11,7 +11,7 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 _(none yet)_
 
 ## Never do
-_(none yet)_
+- 2026-12-31 · Home page length: the 12 frozen sections of "/" must keep their rendered anchors (QA content:section-anchor) and rendered copy must stay ≥80% of the frozen ~3068 words, so home depth can only be reworded/consolidated, ne — why: Post-launch finding asked for a ~5-screen home; trimming 476 duplicate words (to ratio 0.86) only cut 338px, and removing a section or more copy would fail the frozen-anchor and word-ratio checks. (from run_3649ec9c-253)
 
 ## Product decisions
 - 2026-12-31 · 示例演示固定 6 帧、默认每帧 3 s，状态行总长写 0:18；把 Seconds per slide 改成 6 才是 0:36。首屏未就绪主按钮用 aria-disabled="true" 并写 'Add a deck first'，状态行必须含 'Add a deck'。 — why: tool_specs 的 acceptance（sample-deck-in-order 断言 0:18、timings-sum-into-duration 断言 0:36、nothing-to-export-yet 断言 aria-disabled 与 'Add a deck'）会逐条回放；设计文本里曾误写 0:36，已统一。 (from run_1e4f06f7-314)

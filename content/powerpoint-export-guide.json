@@ -1,0 +1,131 @@
+{
+  "title": "Export PowerPoint to Video: Real Routes Compared",
+  "description": "Compare PowerPoint's built-in export, screen recording, online converters, and a free browser route to export PowerPoint to video without uploads.",
+  "h1": "How to Export PowerPoint to Video: Built-In Export, Screen Recording, Online Converters and a Free Browser Route",
+  "heroText": "To export PowerPoint to video, you have four real choices: PowerPoint's built-in File > Export > Create a Video, manual screen recording, an upload-based online converter, or a free browser converter that runs on your own device. This guide compares them on what matters — who each is for, what you need, the main constraint, what you get, and how to check the result — then gives the official PowerPoint steps and the exact steps for the free local route. If your deck is a .pptx and you want an MP4 without uploading it, the browser route is the place to start. If you have desktop PowerPoint and need recorded narration, the built-in export is the stronger tool.",
+  "ctas": [
+    {
+      "label": "Open the free converter",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what can change on export",
+      "href": "#export-limits"
+    }
+  ],
+  "sections": [
+    {
+      "id": "routes",
+      "title": "The four real routes at a glance",
+      "body": "The differences that decide how you export PowerPoint to video are visible in one pass below. Each route lists its audience, its input, its main constraint, its expected output and the quickest verification.",
+      "items": [
+        {
+          "title": "Desktop PowerPoint: File > Export > Create a Video",
+          "body": "Audience: anyone with desktop PowerPoint who wants the most faithful render and can use recorded narration. Input: the .pptx opened in PowerPoint. Constraint: needs a licensed desktop install; rendering time grows with a long or animated deck. Output: MP4 or Windows Media Video. Verify: play the file and check the first and last slide, duration, frame size and audio against what you set."
+        },
+        {
+          "title": "Manual screen recording",
+          "body": "Audience: presenters whose deck relies on animation, embedded video or live narration. Input: the slide show played in real time through a screen recorder. Constraint: real-time capture, so a mistake means re-recording that section. Output: the recorder's video format, usually MP4. Verify: watch for cursor, notifications and lag, and check that audio stays in sync."
+        },
+        {
+          "title": "Upload-based online converter",
+          "body": "Audience: people without desktop PowerPoint who need a quick conversion and accept sending the file to a server. Input: a .pptx, sometimes .ppt, uploaded through the service. Constraint: the file leaves your device, and free limits and watermarks vary by service. Output: usually MP4, possibly watermarked on a free tier. Verify: download, play it, compare with the original and check for a watermark."
+        },
+        {
+          "title": "Free browser converter on this site",
+          "body": "Audience: teachers, trainers and presenters with a .pptx who have no desktop PowerPoint or will not upload the deck. Input: a .pptx loaded in the browser; .ppt must be saved as .pptx first. Constraint: your device must support H.264 encoding, and complex decks need a fidelity check. Output: an H.264/AAC MP4 with optional MP3, M4A or WAV narration. Verify: check the preview order before export, then play the downloaded MP4."
+        }
+      ]
+    },
+    {
+      "id": "powerpoint-export-steps",
+      "title": "Official PowerPoint export steps",
+      "body": "The built-in route is the reference way to export PowerPoint to video from a desktop install, and the result is the benchmark for everything else on this page. Open the deck, confirm the slide order and finish any narration or timing setup first, then follow these steps. 1. Go to File > Export > Create a Video. 2. Choose Full HD 1080p or HD 720p from the resolution list. 3. In the timings box, choose Use Recorded Timings and Narrations if you have already recorded narration or set timings in PowerPoint. If you have not, choose Don't Use Recorded Timings and Narrations and enter the number of seconds each slide should stay on screen in the Seconds to spend on each slide box. 4. Choose MP4 or Windows Media Video as the format. 5. Click Create Video, pick a file name and folder, and click Save. PowerPoint shows a progress bar while it renders. 6. When the progress bar finishes, open the saved file and play it from start to finish. The video uses the slide size set in Design > Slide Size, so a widescreen deck produces a widescreen file. Leave PowerPoint alone while it renders; closing it can interrupt the process. If the deck contains embedded video or audio, the render includes those media files, and the export can take noticeably longer than a static deck. If you need narration, record it first with Slide Show > Record Slide Show, then return to step 3 and choose the recorded timings option. A 720p export is faster and smaller for a quick review copy; 1080p is the safer choice for a file you will send to others. Keep the deck open until the save completes. If you have no desktop PowerPoint, skip to the browser route below."
+    },
+    {
+      "id": "settings",
+      "title": "Settings that decide the result",
+      "body": "The settings that decide how you export PowerPoint to video are resolution, timing mode and format. Pick them before you press Create Video.",
+      "items": [
+        {
+          "title": "Resolution: 1080p vs 720p",
+          "body": "Full HD 1080p keeps small slide text sharper and produces a larger file. HD 720p is smaller and renders faster, which suits a review copy or an email attachment. Either way, the video dimensions follow the slide size and the chosen resolution; confirm them in your player's file information after export."
+        },
+        {
+          "title": "Timing: recorded narration vs fixed seconds",
+          "body": "Use Recorded Timings and Narrations when you have rehearsed or recorded in PowerPoint; the video follows those timings and narration. Don't Use Recorded Timings and Narrations applies one number of seconds to every slide, so it works for an even pace but not for a deck where some slides need much longer than others. For uneven pacing, set and record timings in PowerPoint first."
+        },
+        {
+          "title": "Format: MP4 vs Windows Media Video",
+          "body": "MP4 (H.264 video with AAC audio) is the broad-compatibility choice: browsers, phones, upload forms and most learning systems accept it. Windows Media Video is a Microsoft format that can be needed by older Windows tools or a specific internal workflow; it is a poor default for sharing outside that setting. Choose MP4 unless the recipient or system asks for WMV."
+        },
+        {
+          "title": "Output check: play, first and last slide, duration, frame size, audio",
+          "body": "Open the exported file in a local player and watch it once through. Confirm the first slide appears at the start and the last slide is present at the end; check that the total duration matches the sum of your slide timings; open the player's file properties to confirm the frame size; and listen for narration or check that the audio track is present and in sync. Fix and re-export rather than sending a file you have not played."
+        }
+      ]
+    },
+    {
+      "id": "export-limits",
+      "title": "What can change or drop on export, whichever route you use",
+      "body": "Every route you use to export PowerPoint to video renders rather than screenshots, so the same classes of content can change or drop. Fonts may be substituted when the rendering machine lacks the font you used, shifting line breaks and spacing. Transitions and animations may be flattened, simplified or omitted. SmartArt can lose layout fidelity. Embedded audio or video may be missing, silent or out of sync, and recorded narration can be lost if the route does not carry it. Preview and compare before you commit. In PowerPoint, play the slide show and step through the slides that carry animation or embedded media. In the browser converter, check the slide preview and filmstrip for order and appearance, then play the exported MP4 beside the original. If the result is only simpler, that is the known trade-off; if the file is broken — it will not play, ends early or has no audio — contact [support](/support/) with the deck details, the route you used and what you saw. No route guarantees that a complex deck will look identical on every machine. Your own comparison is the reliable test."
+    },
+    {
+      "id": "online-converters",
+      "title": "Online converters as an upload-based fallback",
+      "body": "When you have no desktop PowerPoint and no time to record, an upload-based online converter is the fallback many people reach for to export PowerPoint to video. You send the .pptx to the service, it renders on its servers, and you download the result. That convenience has a cost: the file leaves your device. For a published deck that may be fine; for an unpublished lesson, client work or a report, treat the upload as a disclosure and read the service's privacy and retention terms first. Free tiers differ. Some add a watermark, some cap file size, page count or conversions per day, and the limits can change without notice. Check the service's own limits page on the day you use it rather than trusting a list from last year, and check the current terms before uploading anything confidential. After download, play the file and compare it with the original, just as you would with any export."
+    },
+    {
+      "id": "local-route",
+      "title": "The free local route, step by step",
+      "body": "The steps to export PowerPoint to video in the browser are deliberately short, because the page is the tool. Open the [free converter on the home page](/). Everything below runs in your browser; the file is not uploaded, and no account is needed. 1. Load your .pptx. Drag it onto the page or use the file picker. Legacy .ppt files are not parsed locally: open the old file in PowerPoint or another viewer and save it as .pptx first. 2. Preview the slides in order. The preview and filmstrip show the deck in presentation order; if a slide is out of order or a layout looks wrong, fix it in the deck and load it again rather than assuming the export will correct it. 3. Set slide timings. Use the per-slide controls to give each slide its own duration. A short, even pace such as 2, 3 or 4 seconds per slide is a good starting point for a text deck. 4. Add narration if you have it. Attach an MP3, M4A or WAV file recorded on your device, and use the preview to check alignment against the slides. 5. Export the MP4. The page shows your device's H.264 and AAC support and the output size and audio status before you start. If H.264 encoding is unavailable, it says so and explains why the export cannot run. 6. Download and check the file. Save the MP4 and play it locally before sending it anywhere. If you need to fix the deck, edit it and reload — a new export replaces the old download so you do not send a stale file. If a conversion fails, the [support page](/support/) lists the monitored address and what to include."
+    },
+    {
+      "id": "reproducible-check",
+      "title": "A reproducible check you can run in a few minutes",
+      "body": "Build a small test deck: three or four slides with plain text, a shape and an image, timed at 2–4 seconds each, plus an optional short audio clip. Run it through each route you are considering when you export PowerPoint to video, and compare the same four things.",
+      "items": [
+        {
+          "title": "Preview order",
+          "body": "In the browser converter, confirm the filmstrip matches the slide order in PowerPoint."
+        },
+        {
+          "title": "First and last frame",
+          "body": "Play the exported file and check that the first slide opens and the last slide is present and not cut off."
+        },
+        {
+          "title": "Duration",
+          "body": "Add up your slide timings and compare the sum with the video's total length. Small rounding differences are normal; a large gap means a timing or audio problem."
+        },
+        {
+          "title": "Frame size and audio",
+          "body": "Check the video's dimensions and confirm the audio track plays and stays in sync."
+        }
+      ]
+    },
+    {
+      "id": "when-not-enough",
+      "title": "When a quick export is not enough",
+      "body": "A quick route to export PowerPoint to video is the right tool for a straightforward deck: text, images, simple shapes, a clear order and ordinary timings. It is not the right tool when the deck depends on complex animation or transition fidelity, recorded narration that must match every slide, or a brand-critical layout where a substituted font would be unacceptable. In those cases, use PowerPoint's own export if you have desktop PowerPoint, record narration there with Slide Show > Record Slide Show, and export at the resolution you need. If you do not have PowerPoint and the deck is complex, present the slide show and capture it with a manual screen recorder, or hand the deck to a designer who can rebuild the affected slides before rendering. Keep the browser route for drafts and simple decks, and choose the heavier route when a visible change would cost more than the time it saves."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I use the browser converter on a phone or tablet?",
+      "answer": "The converter runs in the browser, so it depends on the device's browser and H.264 encoding support. The page reports that support before export; if H.264 encoding is unavailable, it explains that the export cannot run. A desktop browser is the safer choice for long decks."
+    },
+    {
+      "question": "Does the free browser converter add a watermark or require an account?",
+      "answer": "No. The browser converter adds no watermark and needs no account, and the file stays on your device. That is separate from upload-based services, which may watermark free output."
+    },
+    {
+      "question": "What happens if I edit the deck after exporting?",
+      "answer": "The converter works from the file currently loaded, so after you edit or reload a deck, export again. The previous download is not reused."
+    },
+    {
+      "question": "Is Windows Media Video supported in the browser converter?",
+      "answer": "No. The browser route exports MP4 with H.264 video and AAC audio. WMV is available from desktop PowerPoint's built-in export."
+    }
+  ]
+}

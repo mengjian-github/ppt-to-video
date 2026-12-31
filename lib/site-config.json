@@ -236,12 +236,27 @@
       "copyContractRef": "copy:e276f06c69039cc99590f96a9c5ae995674426e96657189df516339ca60dd41d",
       "verdict": "not_applicable",
       "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/powerpoint-export-guide/",
+      "contentKey": "powerpoint-export-guide",
+      "role": "compare",
+      "title": "Export PowerPoint to Video: Real Routes Compared",
+      "description": "Compare PowerPoint's built-in export, screen recording, online converters, and a free browser route to export PowerPoint to video without uploads.",
+      "index": true,
+      "navLabel": "Export Guide",
+      "lastModified": "2026-12-31",
+      "canonical": "/powerpoint-export-guide/"
     }
   ],
   "nav": [
     {
       "label": "Converter",
       "href": "/"
+    },
+    {
+      "label": "Export Guide",
+      "href": "/powerpoint-export-guide/"
     },
     {
       "label": "Support",
@@ -1707,25 +1722,29 @@
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
-      "title": "Converter",
-      "links": [
-        {
-          "label": "PPT to Video",
-          "href": "/"
-        },
-        {
-          "label": "Pricing",
-          "href": "/pricing/"
-        }
-      ]
+   "title": "Converter",
+   "links": [
+    {
+     "label": "PPT to Video",
+     "href": "/"
     },
     {
-      "title": "Help",
-      "links": [
-        {
-          "label": "Support",
-          "href": "/support/"
-        },
+     "label": "Export guide",
+     "href": "/powerpoint-export-guide/"
+    },
+    {
+     "label": "Pricing",
+     "href": "/pricing/"
+    }
+   ]
+  },
+  {
+   "title": "Help",
+   "links": [
+    {
+     "label": "Support",
+     "href": "/support/"
+    },
         {
           "label": "Contact",
           "href": "/contact/"
