@@ -6,996 +6,346 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Ppt to Video — Free PowerPoint to Video Converter, No Upload",
-    "description": "Turn a PowerPoint deck into a real MP4 in your browser: ppt to video done locally, no upload, no watermark, slide timings and your own narration.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "PPT to Video",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "c1a309af39fd241752fe10dc081a1cd589c870a536bb5b859a1df4db6c5572b2",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:afbc158eb063879a9ed3917672268d28f6ac6866f38835001568d1358e7e6fbe",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-31"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Ppt to Video Privacy — Your File Stays on Your Device",
-    "description": "Ppt to Video converts slides entirely in your browser. Your deck is never uploaded, never stored and never analysed. No account, no tracking of private content.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "4527c7ad67eb6b3efa4e9eda296084b01c13bc83db318474738b8483742a6f32",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:e2c0362f88f8e564e31b2709a525509757d302b5e7e620468a6e3e733c3022b3",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-31"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Ppt to Video Terms of Use",
-    "description": "The terms for using Ppt to Video: what the site does, what you may use it for, and the points on ownership, liability and independence from Microsoft.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "56343ac2e4b826eddc33956e9a8d94637bcb3d375539a0752dd8b6f0a666d360",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:ef9871169c2c62672084dbf1ac4a54ed7a7cc6d90053c8d8fec3e52185ad3483",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-31"
-  },
-  {
-    "path": "/support/",
-    "contentKey": "support",
-    "title": "Ppt to Video Support — Help and Troubleshooting",
-    "description": "Something wrong with a conversion? Here is what to write about, what to include so it can be fixed, and what the support desk cannot help with.",
-    "index": true,
-    "canonical": "/support/",
-    "navLabel": "Support",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/support/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ee9bb3b443320744b1bcfc9b1e49419d560a87602809283cf83ebb5b720bdf5c",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:d81e7ca75f2d7945833b53ccd30e594a982815255a39f84a41d6d365c1c4c2ce",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-31"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Ppt to Video Pricing — Pro and Studio Plans",
-    "description": "Ppt to Video plans: Pro $9 a month, Studio $19 a month. Convert PowerPoint to MP4 free in your browser, no watermark. Cancel any time.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Ppt to Video Pricing — Pro and Studio Plans",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "c0cc13d47b70c03c15a994944c43eeab2518c0733c7c060cf62a2a5a88053d30",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:499cdde88e835d8828e5177bc15e14c9aa4aa343bf0da77caa9523744f576e2a",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-31"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Ppt to Video Cookies — What the Site Stores",
-    "description": "Ppt to Video sets no advertising or tracking cookies. The editor needs a little local storage to hold your session; here is what it keeps and how to clear it.",
-    "index": true,
-    "canonical": "/cookies/",
-    "navLabel": "Ppt to Video Cookies — What the Site Stores",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "cae4d58b3f99cbc056e3c838bc87f99e5722d4a477136b23ae218a174c6f99e6",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:32016392ad0cc7e8228ad102df689cd16c203f06b01e34f305806bb339437961",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-31"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Ppt to Video Refund and Cancellation Policy",
-    "description": "Cancel a Ppt to Video plan at any time. Unused time on a yearly plan can be refunded; the intro month is for new customers only. Here is how to ask.",
-    "index": true,
-    "canonical": "/refund/",
-    "navLabel": "Ppt to Video Refund and Cancellation Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "246926096ecb6963ae2b1e8e893f0072198b5799ba76295757a4ae6dc2e93cab",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:aa2837a4010936bb10d44bf7fca296d01f386d7efea32aa497a7f91c6eabdcf1",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-31"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Ppt to Video",
-    "description": "Reach the Ppt to Video team through the message form: a result that looks wrong, a missing feature, a billing question or a privacy request.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact Ppt to Video",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "8c564b47e33b18565fcff0862fe8c115615b24540aa87d0d2ef241c3f15e5fc0",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:e276f06c69039cc99590f96a9c5ae995674426e96657189df516339ca60dd41d",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-31"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Ppt to Video — Free PowerPoint to Video Converter, No Upload",
+      "description": "Turn a PowerPoint deck into a real MP4 in your browser: ppt to video done locally, no upload, no watermark, slide timings and your own narration.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "PPT to Video",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "c1a309af39fd241752fe10dc081a1cd589c870a536bb5b859a1df4db6c5572b2",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:afbc158eb063879a9ed3917672268d28f6ac6866f38835001568d1358e7e6fbe",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Ppt to Video Privacy — Your File Stays on Your Device",
+      "description": "Ppt to Video converts slides entirely in your browser. Your deck is never uploaded, never stored and never analysed. No account, no tracking of private content.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "4527c7ad67eb6b3efa4e9eda296084b01c13bc83db318474738b8483742a6f32",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:e2c0362f88f8e564e31b2709a525509757d302b5e7e620468a6e3e733c3022b3",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Ppt to Video Terms of Use",
+      "description": "The terms for using Ppt to Video: what the site does, what you may use it for, and the points on ownership, liability and independence from Microsoft.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "56343ac2e4b826eddc33956e9a8d94637bcb3d375539a0752dd8b6f0a666d360",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:ef9871169c2c62672084dbf1ac4a54ed7a7cc6d90053c8d8fec3e52185ad3483",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/support/",
+      "contentKey": "support",
+      "title": "Ppt to Video Support — Help and Troubleshooting",
+      "description": "Something wrong with a conversion? Here is what to write about, what to include so it can be fixed, and what the support desk cannot help with.",
+      "index": true,
+      "canonical": "/support/",
+      "navLabel": "Support",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/support/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ee9bb3b443320744b1bcfc9b1e49419d560a87602809283cf83ebb5b720bdf5c",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:d81e7ca75f2d7945833b53ccd30e594a982815255a39f84a41d6d365c1c4c2ce",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Ppt to Video Pricing — Pro and Studio Plans",
+      "description": "Ppt to Video plans: Pro $9 a month, Studio $19 a month. Convert PowerPoint to MP4 free in your browser, no watermark. Cancel any time.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Ppt to Video Pricing — Pro and Studio Plans",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "c0cc13d47b70c03c15a994944c43eeab2518c0733c7c060cf62a2a5a88053d30",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:499cdde88e835d8828e5177bc15e14c9aa4aa343bf0da77caa9523744f576e2a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Ppt to Video Cookies — What the Site Stores",
+      "description": "Ppt to Video sets no advertising or tracking cookies. The editor needs a little local storage to hold your session; here is what it keeps and how to clear it.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Ppt to Video Cookies — What the Site Stores",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "cae4d58b3f99cbc056e3c838bc87f99e5722d4a477136b23ae218a174c6f99e6",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:32016392ad0cc7e8228ad102df689cd16c203f06b01e34f305806bb339437961",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Ppt to Video Refund and Cancellation Policy",
+      "description": "Cancel a Ppt to Video plan at any time. Unused time on a yearly plan can be refunded; the intro month is for new customers only. Here is how to ask.",
+      "index": true,
+      "canonical": "/refund/",
+      "navLabel": "Ppt to Video Refund and Cancellation Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "246926096ecb6963ae2b1e8e893f0072198b5799ba76295757a4ae6dc2e93cab",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:aa2837a4010936bb10d44bf7fca296d01f386d7efea32aa497a7f91c6eabdcf1",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Ppt to Video",
+      "description": "Reach the Ppt to Video team through the message form: a result that looks wrong, a missing feature, a billing question or a privacy request.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact Ppt to Video",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "8c564b47e33b18565fcff0862fe8c115615b24540aa87d0d2ef241c3f15e5fc0",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:e276f06c69039cc99590f96a9c5ae995674426e96657189df516339ca60dd41d",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    }
+  ],
   "nav": [
-  {
-    "label": "Converter",
-    "href": "/"
-  },
-  {
-    "label": "Support",
-    "href": "/support/"
-  }
-],
+    {
+      "label": "Converter",
+      "href": "/"
+    },
+    {
+      "label": "Support",
+      "href": "/support/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#e9f2f0",
-  "surface": "#ffffff",
-  "text": "#08292b",
-  "accent": "#0a5052",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "",
-  "navigationModel": "",
-  "heroComposition": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "iconLanguage": "",
-  "sectionSequence": [
-    "tool-first-screen",
-    "how-it-works",
-    "what-you-get",
-    "worked-example",
-    "on-your-device",
-    "limitations",
-    "compatibility",
-    "privacy",
-    "support",
-    "plans",
-    "comparison",
-    "preparing-a-deck"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "",
-    "",
-    ""
-  ],
-  "typeScale": 1.45,
-  "headingWeight": 400,
-  "headingCase": "none",
-  "contentMeasure": 66,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#e9f2f0",
     "surface": "#ffffff",
     "text": "#08292b",
     "accent": "#0a5052",
-    "secondary": "#f0a63c",
-    "gradient": {
-      "angle": 150,
-      "from": "#cedfdd",
-      "to": "#a6c1c1"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "tool-first-screen",
+      "how-it-works",
+      "what-you-get",
+      "worked-example",
+      "on-your-device",
+      "limitations",
+      "compatibility",
+      "privacy",
+      "support",
+      "plans",
+      "comparison",
+      "preparing-a-deck"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.45,
+    "headingWeight": 400,
+    "headingCase": "none",
+    "contentMeasure": 66,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#e9f2f0",
+      "surface": "#ffffff",
+      "text": "#08292b",
+      "accent": "#0a5052",
+      "secondary": "#f0a63c",
+      "gradient": {
+        "angle": 150,
+        "from": "#cedfdd",
+        "to": "#a6c1c1"
+      },
+      "font": "\"Instrument Sans\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "headingFont": "\"Instrument Serif\", Georgia, \"Times New Roman\", serif"
     },
-    "font": "\"Instrument Sans\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
-    "headingFont": "\"Instrument Serif\", Georgia, \"Times New Roman\", serif"
-  },
-  "variantDefaults": {
-    "nav": "",
-    "hero": "",
-    "tool": "",
-    "upload": "",
-    "input": "",
-    "select": "",
-    "primary": "",
-    "notReady": "",
-    "secondary": "",
-    "statusStrip": "",
-    "prose": "",
-    "cards": ""
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 0.9,
-      "group": 1,
-      "section": 1.15
+    "variantDefaults": {
+      "nav": "",
+      "hero": "",
+      "tool": "",
+      "upload": "",
+      "input": "",
+      "select": "",
+      "primary": "",
+      "notReady": "",
+      "secondary": "",
+      "statusStrip": "",
+      "prose": "",
+      "cards": ""
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1.08,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 1,
-      "ease": "cubic-bezier(0.2,0.7,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Your deck never leaves the room.",
-    "lede": "Turn a PowerPoint deck into a real MP4 in your browser — preview every slide, set the seconds, export."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "variant": "全站外壳：深青页眉条 + 首页深青舞台 + 浅青纸底阅读弧 + 深青一阶收尾带 + 深青页脚",
-    "children": [
-      {
-        "type": "nav",
-        "variant": "常规单行页眉铺在深青场上：左端 32px 白+琥珀方标与字标（Ppt to Video）回首页，紧邻按约 28px 词距",
-        "label": "Primary header"
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.15
       },
-      {
-        "type": "group",
-        "variant": "深青舞台 #0A5052 自页眉下连续铺到 opening 短答底，组内不切背景、不出现图片",
-        "children": [
-          {
-            "type": "hero",
-            "variant": "只渲染一行冻结 H1 'PPT to Video — PowerPoint to MP4 in Your Browser",
-            "label": "Page title",
-            "emphasis": "lead"
-          },
-          {
-            "type": "tool",
-            "variant": "一整块横贯内容宽的白色工作台（2px 深青 #0A5052 外缘、14px 圆角、24px 内边距）：左侧投放井（'Dr",
-            "label": "PPT to Video workbench",
-            "capability": "pptx-to-mp4-local"
-          },
-          {
-            "type": "statusStrip",
-            "variant": "贴工作台底边内侧的一行 role=status 活文本 [data-tool-output]：空闲说还缺什么，运行报当前",
-            "label": "Conversion status"
-          },
-          {
-            "type": "prose",
-            "variant": "HeroTool 的 intro：opening 短答紧随工作台之下、仍在深青舞台上，白字、行宽 ≤68 字符；不可上移",
-            "emphasis": "normal"
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "第一道阅读弧：左方法、右手感，共享上缘与同一左缘",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "六拍有序说明：普通阿拉伯数字与正文同字号、深青 #0A5052（不补零、不加圈框），h3 在上、正文在下，步骤间距大于行",
-                "source": "how-it-works"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "无框题文行：Instrument Serif 20px 标题在上、17px 正文在下，共享左缘；画质与三档的条目按原序作",
-                "source": "what-you-get"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "证明带：整组落在白色面板上（10px 圆角、无描边、无阴影），把实算示例从纸底上抬起",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "timeline",
-                "variant": "代码绘制的 6 帧胶片条：六个 6 秒帧，每帧下方的琥珀时长条等长，右端读 '0:36'；其后的 'Reading th",
-                "source": "worked-example"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "文件在哪处理与被标记的边界并排",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "本组落在 #DCEAE7 平涂浅青阶块上（10px 圆角、24px 内边距），无框题文行",
-                "source": "on-your-device"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "flagged 列表：七条无框题文行两列排布（手机单列），标题点名被丢弃或被标记的部件（跳到最后一页、在放映中触发、被压",
-                "source": "limitations"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "设备与隐私并排",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "单条无框题文行，上缘与右栏对齐",
-                "source": "compatibility"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "本地处理说明作无框题文行两列排布（手机单列），保留原文指向 /privacy/ 与 /cookies/ 的链接",
-                "source": "privacy"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "出错时与方案并排",
-        "children": [
-          {
-            "type": "group",
-            "span": 6,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "症状与修法无框题文行：标题点名症状，正文给修法；保留原文指向 /support/ 与 /contact/ 的链接",
-                "source": "support"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 6,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "Pro 与 Studio 的无框题文行，先写访客感受得到的好处、规格与价格按原文；末句保留指向 /pricing/ 的安",
-                "source": "plans"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "对比表整跨",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "table",
-                "variant": "冻结的四列表格（Question / Cloud converter / Ppt to Video）：表头下 2px 深",
-                "source": "comparison"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "准备清单与人群并排",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "六拍有序步骤：与正文同字号的深青普通数字，h3 在上、正文在下；不补零、不加框",
-                "source": "preparing-a-deck"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "四条人群条目无框题文行（手机单列）",
-                "source": "who-it-is-for"
-              },
-              {
-                "type": "media",
-                "variant": "栏宽 4:3 图版 /images/lecture-hall-screening.png：10px 圆角、无描边无阴影，",
-                "label": "Lecture hall screening"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "faq",
-        "variant": "冻结的 data-copy='faq' 逐条渲染为单列原生 details/summary：问在上答在下，无框、无底色、"
-      },
-      {
-        "type": "actions",
-        "variant": "全页唯一收尾带：深青一阶 #063134 平涂大圆角块（14px、28px 内边距）横贯内容宽，左端一枚 4px 琥珀时"
-      },
-      {
-        "type": "footer",
-        "variant": "深青 #07393C 页脚，与收尾带以留白分隔：左列 32px 方标、字标与 footer_note（浅青 #DCEAE"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.08,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 1,
+        "ease": "cubic-bezier(0.2,0.7,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav",
-          "variant": "与全站同一页眉：深青条、左方标字标、三条成组链接、右端 'Get Pro'",
-          "label": "Primary header"
-        },
-        {
-          "type": "group",
-          "variant": "浅青纸底页头带：只有一行 Instrument Serif 深青墨字 H1 'Ppt to Video pricing'",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "一行题名贴内容左缘；opening 导语与其两条 CTA 不放在卡片之上——导语以 68ch 一段落在计划卡之下，两条",
-              "label": "Page title",
-              "emphasis": "lead"
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "计划卡并排整跨：Cards 等宽三列（1440 下 Pro、Studio、Free 同排，Free 更安静）",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "一个 Plans periods=month:'monthly',year:'yearly' 包住全部卡片，切换开在月付",
-                  "source": "plans"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "对比与计费规则并排，共享上缘",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "table",
-                  "variant": "冻结的四列对照表（Feature / Free / Pro / Studio）：表头下 2px 深青实线，偶行 #E9F",
-                  "source": "compare"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "两条计费规则无框题文行，落在 #DCEAE7 平涂块上（10px 圆角、24px 内边距），保留原文指向 /refund",
-                  "source": "billing"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "faq",
-          "variant": "计费问答单列原生 details/summary：问在上答在下，无框无底色无分割线，summary ≥48px、Inst"
-        },
-        {
-          "type": "footer",
-          "variant": "与全站同一深青页脚"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Your deck never leaves the room.",
+      "lede": "Turn a PowerPoint deck into a real MP4 in your browser — preview every slide, set the seconds, export."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav",
-          "variant": "与全站同一页眉"
-        },
-        {
-          "type": "hero",
-          "variant": "浅青纸底页头：一行 Instrument Serif 深青墨字 H1 'Ppt to Video privacy: yo",
-          "label": "Page title"
-        },
-        {
-          "type": "group",
-          "variant": "一列居中 68ch 阅读列，页头之下按冻结顺序排：靠留白与 #DCEAE7 平涂色阶分节，无框、无分割线",
-          "children": [
-            {
-              "type": "cards",
-              "variant": "标题 + 导语 + 四条无框题文行（h3 标题在上、正文在下），两列排布（手机单列），保留原文链接",
-              "source": "local"
-            },
-            {
-              "type": "cards",
-              "variant": "标题 + 导语 + 三条无框题文行，保留指向 /contact/ 的链接",
-              "source": "what-we-keep"
-            },
-            {
-              "type": "cards",
-              "variant": "标题 + 导语 + 三条无框题文行，保留指向 /contact/、/terms/、/cookies/ 的链接",
-              "source": "your-rights"
-            },
-            {
-              "type": "cards",
-              "variant": "单条无框题文行，落在 #DCEAE7 平涂块上（10px 圆角、24px 内边距）",
-              "source": "what-stays-here"
-            }
-          ]
-        },
-        {
-          "type": "faq",
-          "variant": "四组隐私问答单列原生 details/summary，问在上答在下，无框无底色，summary ≥48px"
-        },
-        {
-          "type": "footer",
-          "variant": "与全站同一深青页脚"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav",
-          "variant": "与全站同一页眉"
-        },
-        {
-          "type": "hero",
-          "variant": "浅青纸底页头：一行 H1 'Cookies on Ppt to Video' 与 opening 段落，CTA 'Bac",
-          "label": "Page title"
-        },
-        {
-          "type": "group",
-          "variant": "一列居中 68ch 阅读列，按冻结顺序：两节靠留白与 #DCEAE7 平涂色阶分开",
-          "children": [
-            {
-              "type": "cards",
-              "variant": "三条无框题文行，两列排布（手机单列）",
-              "source": "what-we-set"
-            },
-            {
-              "type": "cards",
-              "variant": "三条无框题文行，落在 #DCEAE7 平涂块上，保留指向 /privacy/ 与 /terms/ 的链接",
-              "source": "your-control"
-            }
-          ]
-        },
-        {
-          "type": "footer",
-          "variant": "与全站同一深青页脚"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav",
-          "variant": "与全站同一页眉"
-        },
-        {
-          "type": "hero",
-          "variant": "浅青纸底页头：一行 H1 'Refunds and cancellations' 与 opening 段落，CTA 'B",
-          "label": "Page title"
-        },
-        {
-          "type": "group",
-          "variant": "一列居中 68ch 阅读列，按冻结顺序分节",
-          "children": [
-            {
-              "type": "cards",
-              "variant": "三条无框题文行，保留指向 /contact/ 的链接",
-              "source": "cancelling"
-            },
-            {
-              "type": "cards",
-              "variant": "三条无框题文行，落在 #DCEAE7 平涂块上",
-              "source": "refunds"
-            },
-            {
-              "type": "cards",
-              "variant": "三条无框题文行，保留指向 /terms/ 与 /pricing/ 的链接",
-              "source": "how-to-ask"
-            }
-          ]
-        },
-        {
-          "type": "faq",
-          "variant": "三组退款问答单列原生 details/summary，问在上答在下，无框无底色"
-        },
-        {
-          "type": "footer",
-          "variant": "与全站同一深青页脚"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav",
-          "variant": "与全站同一页眉"
-        },
-        {
-          "type": "hero",
-          "variant": "浅青纸底页头：一行 H1 'Ppt to Video terms of use' 与 opening 段落，CTA 'R",
-          "label": "Page title"
-        },
-        {
-          "type": "group",
-          "variant": "一列居中 68ch 阅读列，按冻结顺序分节",
-          "children": [
-            {
-              "type": "cards",
-              "variant": "三条无框题文行",
-              "source": "the-service"
-            },
-            {
-              "type": "cards",
-              "variant": "三条无框题文行，落在 #DCEAE7 平涂块上",
-              "source": "use"
-            },
-            {
-              "type": "cards",
-              "variant": "三条无框题文行，保留指向 /support/ 的链接",
-              "source": "liability"
-            }
-          ]
-        },
-        {
-          "type": "faq",
-          "variant": "四组条款问答单列原生 details/summary，问在上答在下，无框无底色"
-        },
-        {
-          "type": "footer",
-          "variant": "与全站同一深青页脚"
-        }
-      ]
-    }
-  },
-  "/support/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav",
-          "variant": "与全站同一页眉"
-        },
-        {
-          "type": "hero",
-          "variant": "浅青纸底页头：一行 H1 'Ppt to Video support and troubleshooting'（与 na",
-          "label": "Page title"
-        },
-        {
-          "type": "actions",
-          "variant": "页首动作行，不放页尾：浅青 #DCEAE7 平涂块（10px 圆角、24px 内边距）内唯一一枚实心主按钮 'Write"
-        },
-        {
-          "type": "row",
-          "variant": "写作清单与不能帮的事并排，共享上缘",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "四条无框题文行：标题写该带上什么，正文写为什么",
-                  "source": "write-about"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 4,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "整组落在 #DCEAE7 平涂块上（10px 圆角、24px 内边距），无框题文行",
-                  "source": "cannot-help"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "常见成因整跨",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "症状与修法无框题文行两列排布（手机单列）：标题点名症状，正文给修法，保留原文链接",
-                  "source": "common-causes"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer",
-          "variant": "与全站同一深青页脚"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav",
-          "variant": "与全站同一页眉"
-        },
-        {
-          "type": "hero",
-          "variant": "浅青纸底页头：一行 H1 'Contact Ppt to Video'（与 nav 的 'Contact' 同名同页）与",
-          "label": "Page title"
-        },
-        {
-          "type": "row",
-          "variant": "表单与写作指南并排：表单在左、更宽，手机先表单后指南",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "form",
-                  "variant": "页面主表面：消息表单落在 2px 深青 #0A5052 外缘的白色面板上（14px 圆角、24px 内边距），标签在上、",
-                  "label": "Message form",
-                  "capability": "contact-message-builder",
-                  "children": [
-                    {
-                      "type": "select",
-                      "label": "What is this about",
-                      "name": "subject",
-                      "required": true,
-                      "options": [
-                        "A conversion result that looks wrong",
-                        "A feature the tool does not have",
-                        "A plan or billing question",
-                        "A privacy or deletion request"
-                      ]
-                    },
-                    {
-                      "type": "input",
-                      "label": "Your email",
-                      "name": "email",
-                      "placeholder": "you@school.edu",
-                      "required": true,
-                      "inputType": "email"
-                    },
-                    {
-                      "type": "textarea",
-                      "label": "What happened",
-                      "name": "message",
-                      "placeholder": "Which slide pattern, which browser, and what the export showed",
-                      "required": true
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "四条无框题文行：写清该说的内容，落在浅青纸底上，上缘与表单对齐",
-                  "source": "what-to-say"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "不能帮的事整跨",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "整组落在 #DCEAE7 平涂块上（10px 圆角、24px 内边距），无框题文行两列排布（手机单列）",
-                  "source": "cannot-help"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer",
-          "variant": "与全站同一深青页脚"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "variant": "全站外壳：深青页眉条 + 首页深青舞台 + 浅青纸底阅读弧 + 深青一阶收尾带 + 深青页脚",
@@ -1226,516 +576,1192 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "与全站同一页眉：深青条、左方标字标、三条成组链接、右端 'Get Pro'",
+            "label": "Primary header"
+          },
+          {
+            "type": "group",
+            "variant": "浅青纸底页头带：只有一行 Instrument Serif 深青墨字 H1 'Ppt to Video pricing'",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "一行题名贴内容左缘；opening 导语与其两条 CTA 不放在卡片之上——导语以 68ch 一段落在计划卡之下，两条",
+                "label": "Page title",
+                "emphasis": "lead"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "计划卡并排整跨：Cards 等宽三列（1440 下 Pro、Studio、Free 同排，Free 更安静）",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "一个 Plans periods=month:'monthly',year:'yearly' 包住全部卡片，切换开在月付",
+                    "source": "plans"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "对比与计费规则并排，共享上缘",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "table",
+                    "variant": "冻结的四列对照表（Feature / Free / Pro / Studio）：表头下 2px 深青实线，偶行 #E9F",
+                    "source": "compare"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "两条计费规则无框题文行，落在 #DCEAE7 平涂块上（10px 圆角、24px 内边距），保留原文指向 /refund",
+                    "source": "billing"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "计费问答单列原生 details/summary：问在上答在下，无框无底色无分割线，summary ≥48px、Inst"
+          },
+          {
+            "type": "footer",
+            "variant": "与全站同一深青页脚"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "与全站同一页眉"
+          },
+          {
+            "type": "hero",
+            "variant": "浅青纸底页头：一行 Instrument Serif 深青墨字 H1 'Ppt to Video privacy: yo",
+            "label": "Page title"
+          },
+          {
+            "type": "group",
+            "variant": "一列居中 68ch 阅读列，页头之下按冻结顺序排：靠留白与 #DCEAE7 平涂色阶分节，无框、无分割线",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "标题 + 导语 + 四条无框题文行（h3 标题在上、正文在下），两列排布（手机单列），保留原文链接",
+                "source": "local"
+              },
+              {
+                "type": "cards",
+                "variant": "标题 + 导语 + 三条无框题文行，保留指向 /contact/ 的链接",
+                "source": "what-we-keep"
+              },
+              {
+                "type": "cards",
+                "variant": "标题 + 导语 + 三条无框题文行，保留指向 /contact/、/terms/、/cookies/ 的链接",
+                "source": "your-rights"
+              },
+              {
+                "type": "cards",
+                "variant": "单条无框题文行，落在 #DCEAE7 平涂块上（10px 圆角、24px 内边距）",
+                "source": "what-stays-here"
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "四组隐私问答单列原生 details/summary，问在上答在下，无框无底色，summary ≥48px"
+          },
+          {
+            "type": "footer",
+            "variant": "与全站同一深青页脚"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "与全站同一页眉"
+          },
+          {
+            "type": "hero",
+            "variant": "浅青纸底页头：一行 H1 'Cookies on Ppt to Video' 与 opening 段落，CTA 'Bac",
+            "label": "Page title"
+          },
+          {
+            "type": "group",
+            "variant": "一列居中 68ch 阅读列，按冻结顺序：两节靠留白与 #DCEAE7 平涂色阶分开",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "三条无框题文行，两列排布（手机单列）",
+                "source": "what-we-set"
+              },
+              {
+                "type": "cards",
+                "variant": "三条无框题文行，落在 #DCEAE7 平涂块上，保留指向 /privacy/ 与 /terms/ 的链接",
+                "source": "your-control"
+              }
+            ]
+          },
+          {
+            "type": "footer",
+            "variant": "与全站同一深青页脚"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "与全站同一页眉"
+          },
+          {
+            "type": "hero",
+            "variant": "浅青纸底页头：一行 H1 'Refunds and cancellations' 与 opening 段落，CTA 'B",
+            "label": "Page title"
+          },
+          {
+            "type": "group",
+            "variant": "一列居中 68ch 阅读列，按冻结顺序分节",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "三条无框题文行，保留指向 /contact/ 的链接",
+                "source": "cancelling"
+              },
+              {
+                "type": "cards",
+                "variant": "三条无框题文行，落在 #DCEAE7 平涂块上",
+                "source": "refunds"
+              },
+              {
+                "type": "cards",
+                "variant": "三条无框题文行，保留指向 /terms/ 与 /pricing/ 的链接",
+                "source": "how-to-ask"
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "三组退款问答单列原生 details/summary，问在上答在下，无框无底色"
+          },
+          {
+            "type": "footer",
+            "variant": "与全站同一深青页脚"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "与全站同一页眉"
+          },
+          {
+            "type": "hero",
+            "variant": "浅青纸底页头：一行 H1 'Ppt to Video terms of use' 与 opening 段落，CTA 'R",
+            "label": "Page title"
+          },
+          {
+            "type": "group",
+            "variant": "一列居中 68ch 阅读列，按冻结顺序分节",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "三条无框题文行",
+                "source": "the-service"
+              },
+              {
+                "type": "cards",
+                "variant": "三条无框题文行，落在 #DCEAE7 平涂块上",
+                "source": "use"
+              },
+              {
+                "type": "cards",
+                "variant": "三条无框题文行，保留指向 /support/ 的链接",
+                "source": "liability"
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "四组条款问答单列原生 details/summary，问在上答在下，无框无底色"
+          },
+          {
+            "type": "footer",
+            "variant": "与全站同一深青页脚"
+          }
+        ]
+      }
+    },
+    "/support/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "与全站同一页眉"
+          },
+          {
+            "type": "hero",
+            "variant": "浅青纸底页头：一行 H1 'Ppt to Video support and troubleshooting'（与 na",
+            "label": "Page title"
+          },
+          {
+            "type": "actions",
+            "variant": "页首动作行，不放页尾：浅青 #DCEAE7 平涂块（10px 圆角、24px 内边距）内唯一一枚实心主按钮 'Write"
+          },
+          {
+            "type": "row",
+            "variant": "写作清单与不能帮的事并排，共享上缘",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "四条无框题文行：标题写该带上什么，正文写为什么",
+                    "source": "write-about"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "整组落在 #DCEAE7 平涂块上（10px 圆角、24px 内边距），无框题文行",
+                    "source": "cannot-help"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "常见成因整跨",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "症状与修法无框题文行两列排布（手机单列）：标题点名症状，正文给修法，保留原文链接",
+                    "source": "common-causes"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer",
+            "variant": "与全站同一深青页脚"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "与全站同一页眉"
+          },
+          {
+            "type": "hero",
+            "variant": "浅青纸底页头：一行 H1 'Contact Ppt to Video'（与 nav 的 'Contact' 同名同页）与",
+            "label": "Page title"
+          },
+          {
+            "type": "row",
+            "variant": "表单与写作指南并排：表单在左、更宽，手机先表单后指南",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "form",
+                    "variant": "页面主表面：消息表单落在 2px 深青 #0A5052 外缘的白色面板上（14px 圆角、24px 内边距），标签在上、",
+                    "label": "Message form",
+                    "capability": "contact-message-builder",
+                    "children": [
+                      {
+                        "type": "select",
+                        "label": "What is this about",
+                        "name": "subject",
+                        "required": true,
+                        "options": [
+                          "A conversion result that looks wrong",
+                          "A feature the tool does not have",
+                          "A plan or billing question",
+                          "A privacy or deletion request"
+                        ]
+                      },
+                      {
+                        "type": "input",
+                        "label": "Your email",
+                        "name": "email",
+                        "placeholder": "you@school.edu",
+                        "required": true,
+                        "inputType": "email"
+                      },
+                      {
+                        "type": "textarea",
+                        "label": "What happened",
+                        "name": "message",
+                        "placeholder": "Which slide pattern, which browser, and what the export showed",
+                        "required": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "四条无框题文行：写清该说的内容，落在浅青纸底上，上缘与表单对齐",
+                    "source": "what-to-say"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "不能帮的事整跨",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "整组落在 #DCEAE7 平涂块上（10px 圆角、24px 内边距），无框题文行两列排布（手机单列）",
+                    "source": "cannot-help"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer",
+            "variant": "与全站同一深青页脚"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "variant": "全站外壳：深青页眉条 + 首页深青舞台 + 浅青纸底阅读弧 + 深青一阶收尾带 + 深青页脚",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "常规单行页眉铺在深青场上：左端 32px 白+琥珀方标与字标（Ppt to Video）回首页，紧邻按约 28px 词距",
+            "label": "Primary header"
+          },
+          {
+            "type": "group",
+            "variant": "深青舞台 #0A5052 自页眉下连续铺到 opening 短答底，组内不切背景、不出现图片",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只渲染一行冻结 H1 'PPT to Video — PowerPoint to MP4 in Your Browser",
+                "label": "Page title",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "一整块横贯内容宽的白色工作台（2px 深青 #0A5052 外缘、14px 圆角、24px 内边距）：左侧投放井（'Dr",
+                "label": "PPT to Video workbench",
+                "capability": "pptx-to-mp4-local"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "贴工作台底边内侧的一行 role=status 活文本 [data-tool-output]：空闲说还缺什么，运行报当前",
+                "label": "Conversion status"
+              },
+              {
+                "type": "prose",
+                "variant": "HeroTool 的 intro：opening 短答紧随工作台之下、仍在深青舞台上，白字、行宽 ≤68 字符；不可上移",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "第一道阅读弧：左方法、右手感，共享上缘与同一左缘",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "六拍有序说明：普通阿拉伯数字与正文同字号、深青 #0A5052（不补零、不加圈框），h3 在上、正文在下，步骤间距大于行",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "无框题文行：Instrument Serif 20px 标题在上、17px 正文在下，共享左缘；画质与三档的条目按原序作",
+                    "source": "what-you-get"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "证明带：整组落在白色面板上（10px 圆角、无描边、无阴影），把实算示例从纸底上抬起",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "timeline",
+                    "variant": "代码绘制的 6 帧胶片条：六个 6 秒帧，每帧下方的琥珀时长条等长，右端读 '0:36'；其后的 'Reading th",
+                    "source": "worked-example"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "文件在哪处理与被标记的边界并排",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "本组落在 #DCEAE7 平涂浅青阶块上（10px 圆角、24px 内边距），无框题文行",
+                    "source": "on-your-device"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "flagged 列表：七条无框题文行两列排布（手机单列），标题点名被丢弃或被标记的部件（跳到最后一页、在放映中触发、被压",
+                    "source": "limitations"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "设备与隐私并排",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "单条无框题文行，上缘与右栏对齐",
+                    "source": "compatibility"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "本地处理说明作无框题文行两列排布（手机单列），保留原文指向 /privacy/ 与 /cookies/ 的链接",
+                    "source": "privacy"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "出错时与方案并排",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "症状与修法无框题文行：标题点名症状，正文给修法；保留原文指向 /support/ 与 /contact/ 的链接",
+                    "source": "support"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "Pro 与 Studio 的无框题文行，先写访客感受得到的好处、规格与价格按原文；末句保留指向 /pricing/ 的安",
+                    "source": "plans"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "对比表整跨",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "table",
+                    "variant": "冻结的四列表格（Question / Cloud converter / Ppt to Video）：表头下 2px 深",
+                    "source": "comparison"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "准备清单与人群并排",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "六拍有序步骤：与正文同字号的深青普通数字，h3 在上、正文在下；不补零、不加框",
+                    "source": "preparing-a-deck"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "四条人群条目无框题文行（手机单列）",
+                    "source": "who-it-is-for"
+                  },
+                  {
+                    "type": "media",
+                    "variant": "栏宽 4:3 图版 /images/lecture-hall-screening.png：10px 圆角、无描边无阴影，",
+                    "label": "Lecture hall screening"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "冻结的 data-copy='faq' 逐条渲染为单列原生 details/summary：问在上答在下，无框、无底色、"
+          },
+          {
+            "type": "actions",
+            "variant": "全页唯一收尾带：深青一阶 #063134 平涂大圆角块（14px、28px 内边距）横贯内容宽，左端一枚 4px 琥珀时"
+          },
+          {
+            "type": "footer",
+            "variant": "深青 #07393C 页脚，与收尾带以留白分隔：左列 32px 方标、字标与 footer_note（浅青 #DCEAE"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [
-  {
-    "id": "contact-message-builder",
-    "title": "Contact message composer",
-    "summary": "Trims and counts the message the visitor types so the form shows exactly what will be sent and blocks an empty send; the message itself is delivered by the site's contact form (data-shipsite-contact).",
-    "operation": "text-transform",
-    "params": {
-      "pipeline": [
-        "trim",
-        "collapse-whitespace",
-        "count"
-      ],
-      "sourceInput": "message"
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The three fields are cleaned and counted on the page; nothing leaves the browser until the visitor sends the form.",
-    "inputs": [
-      {
-        "id": "email",
-        "kind": "text",
-        "label": "Your email",
-        "required": true
+    {
+      "id": "contact-message-builder",
+      "title": "Contact message composer",
+      "summary": "Trims and counts the message the visitor types so the form shows exactly what will be sent and blocks an empty send; the message itself is delivered by the site's contact form (data-shipsite-contact).",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "trim",
+          "collapse-whitespace",
+          "count"
+        ],
+        "sourceInput": "message"
       },
-      {
-        "id": "message",
-        "kind": "text",
-        "label": "What happened",
-        "required": true
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "text",
-        "label": "Prepared message"
-      }
-    ],
-    "states": {
-      "idle": "The form is ready; the status line says what to include.",
-      "working": "The message is being cleaned and counted while the send button shows progress.",
-      "success": "The status line says the message was sent and when to expect a reply.",
-      "error": "The status line names the field that needs fixing and keeps the typed text.",
-      "empty": "No message typed yet; Send message is not ready."
-    },
-    "validation": [
-      {
-        "id": "message-required",
-        "rule": "message is not empty after trim",
-        "message": "Write a message before sending."
-      },
-      {
-        "id": "email-valid",
-        "rule": "email contains a name, an @ and a domain",
-        "message": "Add an email address we can reply to."
-      }
-    ],
-    "limits": {
-      "notes": "Runs in the browser on the typed fields only; no file is read."
-    },
-    "telemetry": [
-      "contact-message-builder-run"
-    ]
-  }
-],
-  "toolSpecs": [
-  {
-    "id": "pptx-to-mp4-local",
-    "title": "PPT to Video local converter",
-    "jtbd": "Renders a local PPTX in presentation order to a real MP4 in the visitor's browser, preserving slide text, images, geometry, backgrounds and proportions, with per-slide timings and optional narration (H.264, AAC); no upload, no watermark.",
-    "inputs": [
-      {
-        "id": "deck",
-        "kind": "file",
-        "label": "PowerPoint deck (.pptx)",
-        "help": "The visible Choose file button inside the drop zone reads this file; 'Try a sample deck' [data-sample] loads the built-in 6-slide example; read slides appear as [data-filmstrip] [data-slide] frames in",
-        "required": true,
-        "typical": {
-          "kind": "document",
-          "profile": "a .pptx deck with text, shapes and photos, 5-40 slides, 1-30 MB; up to 150 MB and 300 slides"
-        }
-      },
-      {
-        "id": "slide-seconds",
-        "kind": "number",
-        "label": "Seconds per slide",
-        "help": "Default seconds for every slide when a deck is read; each slide's seconds can then be changed in its filmstrip frame, and the sum is the video length shown in [data-tool-output].",
-        "placeholder": "3"
-      },
-      {
-        "id": "narration",
-        "kind": "file",
-        "label": "Narration audio (optional)",
-        "required": true,
-        "typical": {
-          "kind": "speech",
-          "profile": "one recorded voice track as MP3, M4A or WAV, 1-10 minutes, 1-12 MB"
-        }
-      }
-    ],
-    "output": {
-      "label": "MP4 video",
-      "description": "A real MP4 (H.264 video; AAC audio when narration is attached) saved to the visitor's disk only after the browser decodes its own file back and checks frame count, last frame, duration, dimensions and"
-    },
-    "acceptance": [
-      {
-        "id": "sample-deck-in-order",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "[data-sample]"
-          },
-          {
-            "do": "wait-for",
-            "target": "[data-filmstrip]",
-            "attr": "data-ready",
-            "value": "true",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "assert-count",
-            "target": "[data-filmstrip] [data-slide]",
-            "min": 6,
-            "max": 6
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "6 slides"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "0:18"
-          }
-        ]
-      },
-      {
-        "id": "timings-sum-into-duration",
-        "given": {
-          "slide-seconds": "6"
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The three fields are cleaned and counted on the page; nothing leaves the browser until the visitor sends the form.",
+      "inputs": [
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Your email",
+          "required": true
         },
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "[data-sample]"
-          },
-          {
-            "do": "wait-for",
-            "target": "[data-filmstrip]",
-            "attr": "data-ready",
-            "value": "true",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "0:36"
-          }
-        ]
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "What happened",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "Prepared message"
+        }
+      ],
+      "states": {
+        "idle": "The form is ready; the status line says what to include.",
+        "working": "The message is being cleaned and counted while the send button shows progress.",
+        "success": "The status line says the message was sent and when to expect a reply.",
+        "error": "The status line names the field that needs fixing and keeps the typed text.",
+        "empty": "No message typed yet; Send message is not ready."
       },
-      {
-        "id": "narration-export-download",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "[data-sample]"
-          },
-          {
-            "do": "wait-for",
-            "target": "[data-filmstrip]",
-            "attr": "data-ready",
-            "value": "true",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "wait-for",
-            "target": "[data-download]",
-            "attr": "data-state",
-            "value": "ready",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "AAC"
-          },
-          {
-            "do": "download",
-            "target": "Download MP4",
-            "type": "mp4",
-            "minSeconds": 1
+      "validation": [
+        {
+          "id": "message-required",
+          "rule": "message is not empty after trim",
+          "message": "Write a message before sending."
+        },
+        {
+          "id": "email-valid",
+          "rule": "email contains a name, an @ and a domain",
+          "message": "Add an email address we can reply to."
+        }
+      ],
+      "limits": {
+        "notes": "Runs in the browser on the typed fields only; no file is read."
+      },
+      "telemetry": [
+        "contact-message-builder-run"
+      ]
+    }
+  ],
+  "toolSpecs": [
+    {
+      "id": "pptx-to-mp4-local",
+      "title": "PPT to Video local converter",
+      "jtbd": "Renders a local PPTX in presentation order to a real MP4 in the visitor's browser, preserving slide text, images, geometry, backgrounds and proportions, with per-slide timings and optional narration (H.264, AAC); no upload, no watermark.",
+      "inputs": [
+        {
+          "id": "deck",
+          "kind": "file",
+          "label": "PowerPoint deck (.pptx)",
+          "help": "The visible Choose file button inside the drop zone reads this file; 'Try a sample deck' [data-sample] loads the built-in 6-slide example; read slides appear as [data-filmstrip] [data-slide] frames in",
+          "required": true,
+          "typical": {
+            "kind": "document",
+            "profile": "a .pptx deck with text, shapes and photos, 5-40 slides, 1-30 MB; up to 150 MB and 300 slides"
           }
-        ],
-        "files": {
-          "narration": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+        },
+        {
+          "id": "slide-seconds",
+          "kind": "number",
+          "label": "Seconds per slide",
+          "help": "Default seconds for every slide when a deck is read; each slide's seconds can then be changed in its filmstrip frame, and the sum is the video length shown in [data-tool-output].",
+          "placeholder": "3"
+        },
+        {
+          "id": "narration",
+          "kind": "file",
+          "label": "Narration audio (optional)",
+          "required": true,
+          "typical": {
+            "kind": "speech",
+            "profile": "one recorded voice track as MP3, M4A or WAV, 1-10 minutes, 1-12 MB"
           }
         }
+      ],
+      "output": {
+        "label": "MP4 video",
+        "description": "A real MP4 (H.264 video; AAC audio when narration is attached) saved to the visitor's disk only after the browser decodes its own file back and checks frame count, last frame, duration, dimensions and"
       },
-      {
-        "id": "nothing-to-export-yet",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "assert-attr",
-            "target": "@primary",
-            "attr": "aria-disabled",
-            "equals": "true"
+      "acceptance": [
+        {
+          "id": "sample-deck-in-order",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "[data-sample]"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-filmstrip]",
+              "attr": "data-ready",
+              "value": "true",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-filmstrip] [data-slide]",
+              "min": 6,
+              "max": 6
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "6 slides"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "0:18"
+            }
+          ]
+        },
+        {
+          "id": "timings-sum-into-duration",
+          "given": {
+            "slide-seconds": "6"
           },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Add a deck"
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "[data-sample]"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-filmstrip]",
+              "attr": "data-ready",
+              "value": "true",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "0:36"
+            }
+          ]
+        },
+        {
+          "id": "narration-export-download",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "[data-sample]"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-filmstrip]",
+              "attr": "data-ready",
+              "value": "true",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-download]",
+              "attr": "data-state",
+              "value": "ready",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "AAC"
+            },
+            {
+              "do": "download",
+              "target": "Download MP4",
+              "type": "mp4",
+              "minSeconds": 1
+            }
+          ],
+          "files": {
+            "narration": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
           }
-        ],
-        "files": {
-          "deck": null
+        },
+        {
+          "id": "nothing-to-export-yet",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "assert-attr",
+              "target": "@primary",
+              "attr": "aria-disabled",
+              "equals": "true"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Add a deck"
+            }
+          ],
+          "files": {
+            "deck": null
+          }
+        },
+        {
+          "id": "legacy-ppt-refused",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": ".ppt"
+            }
+          ],
+          "files": {
+            "deck": {
+              "name": "term-plan.ppt",
+              "mimeType": "application/vnd.ms-powerpoint",
+              "base64": "0M8R4KGxGuE="
+            }
+          }
         }
-      },
-      {
-        "id": "legacy-ppt-refused",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": ".ppt"
-          }
-        ],
-        "files": {
-          "deck": {
-            "name": "term-plan.ppt",
-            "mimeType": "application/vnd.ms-powerpoint",
-            "base64": "0M8R4KGxGuE="
-          }
-        }
-      }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Unzipping the PPTX, drawing each slide on canvas, WebCodecs H.264 encoding, Web Audio AAC encoding and MP4 muxing all run from scripts self-hosted on ppttovideo.net; the page makes no upload request a"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Renders a local PPTX in presentation order to a real MP4 in the visitor's browser, preserving slide text, images, geometry, backgrounds and proportions, with per-slide timings and optional narration (H.264, AAC); no upload, no watermark."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Unzipping the PPTX, drawing each slide on canvas, WebCodecs H.264 encoding, Web Audio AAC encoding and MP4 muxing all run from scripts self-hosted on ppttovideo.net; the page makes no upload request a"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Renders a local PPTX in presentation order to a real MP4 in the visitor's browser, preserving slide text, images, geometry, backgrounds and proportions, with per-slide timings and optional narration (H.264, AAC); no upload, no watermark."],"requiresAuth":true,"requiresBilling":true},
+    "requiresAuth": true,
+    "requiresBilling": true
+  },
   "publicSalesAllowed": true,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "358b2435469329c625af66d13a5658a1e315616b950a64744f83dfcd95bb1c0d",
   "assetPlan": [
-  {
-    "path": "/images/lecture-hall-screening.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/3866658/pexels-photo-3866658.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/empty-cinema-theater-hall-with-black-chairs-and-monitors-3866658/",
-    "license": "pexels-license",
-    "attribution": "Grace Kusta Nasralla via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "who-it-is-for",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "",
-    "shape": ""
-  },
-  {
-    "path": "/images/entities/cloud-vs-local-file.svg",
-    "subject": "Where the file goes",
-    "purpose": "",
-    "alt": "Where the file goes",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cloud-vs-local-file",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cloud-vs-local-watermark.svg",
-    "subject": "Watermark on the free tier",
-    "purpose": "",
-    "alt": "Watermark on the free tier",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cloud-vs-local-watermark",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cloud-vs-local-free.svg",
-    "subject": "Free ceiling",
-    "purpose": "",
-    "alt": "Free ceiling",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cloud-vs-local-free",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cloud-vs-local-content.svg",
-    "subject": "What the video holds",
-    "purpose": "",
-    "alt": "What the video holds",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cloud-vs-local-content",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cloud-vs-local-price.svg",
-    "subject": "Minimum price of the tool",
-    "purpose": "",
-    "alt": "Minimum price of the tool",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cloud-vs-local-price",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plan-slides-per-deck.svg",
-    "subject": "Slides per deck",
-    "purpose": "",
-    "alt": "Slides per deck",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plan-slides-per-deck",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plan-exports-per-month.svg",
-    "subject": "Exports per month",
-    "purpose": "",
-    "alt": "Exports per month",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plan-exports-per-month",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plan-price-monthly.svg",
-    "subject": "Price, billed monthly",
-    "purpose": "",
-    "alt": "Price, billed monthly",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plan-price-monthly",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plan-price-yearly.svg",
-    "subject": "Price, billed yearly",
-    "purpose": "",
-    "alt": "Price, billed yearly",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plan-price-yearly",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/lecture-hall-screening.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/3866658/pexels-photo-3866658.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/empty-cinema-theater-hall-with-black-chairs-and-monitors-3866658/",
+      "license": "pexels-license",
+      "attribution": "Grace Kusta Nasralla via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "who-it-is-for",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": ""
+    },
+    {
+      "path": "/images/entities/cloud-vs-local-file.svg",
+      "subject": "Where the file goes",
+      "purpose": "",
+      "alt": "Where the file goes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cloud-vs-local-file",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cloud-vs-local-watermark.svg",
+      "subject": "Watermark on the free tier",
+      "purpose": "",
+      "alt": "Watermark on the free tier",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cloud-vs-local-watermark",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cloud-vs-local-free.svg",
+      "subject": "Free ceiling",
+      "purpose": "",
+      "alt": "Free ceiling",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cloud-vs-local-free",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cloud-vs-local-content.svg",
+      "subject": "What the video holds",
+      "purpose": "",
+      "alt": "What the video holds",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cloud-vs-local-content",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cloud-vs-local-price.svg",
+      "subject": "Minimum price of the tool",
+      "purpose": "",
+      "alt": "Minimum price of the tool",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cloud-vs-local-price",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-slides-per-deck.svg",
+      "subject": "Slides per deck",
+      "purpose": "",
+      "alt": "Slides per deck",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-slides-per-deck",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-exports-per-month.svg",
+      "subject": "Exports per month",
+      "purpose": "",
+      "alt": "Exports per month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-exports-per-month",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-price-monthly.svg",
+      "subject": "Price, billed monthly",
+      "purpose": "",
+      "alt": "Price, billed monthly",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-price-monthly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-price-yearly.svg",
+      "subject": "Price, billed yearly",
+      "purpose": "",
+      "alt": "Price, billed yearly",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-price-yearly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{\n  --background:#E9F2F0;\n  --surface:#FFFFFF;\n  --surface-alt:#DCEAE7;\n  --text:#08292B;\n  --text-muted:#3E5B5C;\n  --accent:#0A5052;\n  --accent-hover:#073E40;\n  --accent-pressed:#052F31;\n  --accent-muted:#3F7371;\n  --on-accent:#FFFFFF;\n  --secondary:#F0A63C;\n  --on-secondary:#072B2C;\n  --stage:#0A5052;\n  --stage-deep:#063134;\n  --line:#B9D2CE;\n  --line-strong:#5B7674;\n  --radius:14px;\n  --radius-card:10px;\n  --radius-control:8px;\n  --radius-frame:4px;\n  --font-display:\"Instrument Serif\", Georgia, \"Times New Roman\", serif;\n  --font-body:\"Instrument Sans\", system-ui, -apple-system, \"Segoe UI\", sans-serif;\n  --ease:cubic-bezier(0.2,0.7,0.2,1);\n}\nhtml{background:var(--background);color:var(--text);}\nbody{font-family:var(--font-body);font-size:17px;line-height:1.62;color:var(--text);background:var(--background);text-rendering:optimizeLegibility;}\nh1,h2,h3{font-family:var(--font-display);font-weight:400;line-height:1.12;letter-spacing:-0.01em;text-wrap:balance;}\np,li{text-wrap:pretty;}\n::selection{background:var(--secondary);color:var(--on-secondary);}\n:focus-visible{outline:3px solid var(--secondary);outline-offset:2px;}\n.ss-hero:has(.ss-tool){background:var(--stage);color:var(--on-accent);}\n.ss-hero:has(.ss-tool) h1{color:var(--on-accent);}\n.ss-tool{background:var(--surface);border-radius:var(--radius);}\n.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius-control);}\n.ss-primary:hover{background:var(--accent-hover);}\n.ss-primary:active{background:var(--accent-pressed);}\n.ss-primary[aria-disabled=\"true\"]{background:var(--accent-muted);color:var(--on-accent);}\n.ss-secondary{border-radius:var(--radius-control);}\n[data-duration-bar]{background:var(--secondary);border-radius:var(--radius-frame);}\n@media (prefers-reduced-motion: reduce){\n  *,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important;scroll-behavior:auto !important;}\n}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "contact-message-builder",
-    "pptx-to-mp4-local"
+    "executableCapabilityIds": [
+      "contact-message-builder",
+      "pptx-to-mp4-local"
+    ],
+    "authE2E": true,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap"
   ],
-  "authE2E": true,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap"],
   "ogImage": "/images/lecture-hall-screening.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Converter",
-    "links": [
-      {
-        "label": "PPT to Video",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      }
-    ]
-  },
-  {
-    "title": "Help",
-    "links": [
-      {
-        "label": "Support",
-        "href": "/support/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Refund and cancellation",
-        "href": "/refund/"
-      }
-    ]
+    {
+      "title": "Converter",
+      "links": [
+        {
+          "label": "PPT to Video",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Help",
+      "links": [
+        {
+          "label": "Support",
+          "href": "/support/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Refund and cancellation",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Ppt to Video is an independent tool and is not affiliated with, endorsed by or sponsored by Microsoft; PowerPoint is a Microsoft product. Decks, narration and the MP4 stay on your device — nothing you load is uploaded or kept.",
+  "analyticsTags": {
+    "ga4": "G-62X0WJB1G2",
+    "clarity": "100wu1l1zws",
+    "gtm": "GTM-NJZ47FGF",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "ppttovideo.net"
+    }
   }
-],
-  "footerNote": "Ppt to Video is an independent tool and is not affiliated with, endorsed by or sponsored by Microsoft; PowerPoint is a Microsoft product. Decks, narration and the MP4 stay on your device — nothing you load is uploaded or kept."
 }

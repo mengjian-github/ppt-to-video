@@ -1,4 +1,4 @@
-import { Container } from "@/components/Layout";
+import { Container, inline } from "@/components/Layout";
 import { SiteChrome } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 import { PricingPlans } from "./PricingPlans";
@@ -22,7 +22,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
   return (
     <SiteChrome config={config} currentPath="/pricing/">
       <PageHero title={c.h1}>
-        {c.heroText ? <p className="pg-lead">{c.heroText}</p> : null}
+        {c.heroText ? <p className="pg-lead">{inline(c.heroText)}</p> : null}
       </PageHero>
       <section className="pricing-band" id="plans">
         <Container>

@@ -3,6 +3,7 @@
   "description": "Ppt to Video converts slides entirely in your browser. Your deck is never uploaded, never stored and never analysed. No account, no tracking of private content.",
   "h1": "Ppt to Video privacy: your file never leaves your device",
   "heroText": "When you convert a deck on Ppt to Video, the file is read and rendered by your own browser. The slides never travel to a server, so your file privacy is the default rather than a setting: there is nothing for us to keep, log or share. This page says exactly what that means and what little the site does keep so it can work.",
+  "lastUpdated": "2026-12-29",
   "ctas": [
     {
       "label": "Convert a deck now",

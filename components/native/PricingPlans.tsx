@@ -14,7 +14,7 @@ type Tier = {
   free?: boolean;
 };
 
-const ENTRY_OFFER = "pro-intro-monthly";
+const ENTRY_OFFER = "pro-intro";
 
 const TIERS: Tier[] = [
   {
@@ -37,14 +37,14 @@ const TIERS: Tier[] = [
     monthly: {
       price: "$3",
       note: "First month, then $9/month",
-      href: "/api/pay/checkout?plan=pro-monthly",
-      product: "pro-monthly",
+      href: "/api/pay/checkout?plan=pro",
+      product: "pro",
     },
     yearly: {
       price: "$7.50",
       note: "per month, billed $90 a year",
-      href: "/api/pay/checkout?plan=pro-yearly",
-      product: "pro-yearly",
+      href: "/api/pay/checkout?plan=pro-annual",
+      product: "pro-annual",
     },
     slides: "Up to 100 slides per deck",
     exports: "60 exports a month",
@@ -61,14 +61,14 @@ const TIERS: Tier[] = [
     monthly: {
       price: "$19",
       note: "per month",
-      href: "/api/pay/checkout?plan=studio-monthly",
-      product: "studio-monthly",
+      href: "/api/pay/checkout?plan=studio",
+      product: "studio",
     },
     yearly: {
       price: "$15.83",
       note: "per month, billed $190 a year",
-      href: "/api/pay/checkout?plan=studio-yearly",
-      product: "studio-yearly",
+      href: "/api/pay/checkout?plan=studio-annual",
+      product: "studio-annual",
     },
     slides: "Up to 300 slides per deck",
     exports: "200 exports a month",

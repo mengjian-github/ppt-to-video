@@ -1,4 +1,4 @@
-import { Container, Section } from "@/components/Layout";
+import { Container, Section, inline } from "@/components/Layout";
 import { SiteChrome } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "./registry";
@@ -16,6 +16,7 @@ export function ContactPage({ content, config }: NativeRouteProps) {
   const c = content as unknown as {
     h1: string;
     heroText?: string;
+    lastUpdated?: string;
     ctas?: Cta[];
     sections: ContentSection[];
     faq?: FaqItem[];
@@ -23,8 +24,8 @@ export function ContactPage({ content, config }: NativeRouteProps) {
   const strings = uiStringsFor(config.language || "en");
   return (
     <SiteChrome config={config} currentPath="/contact/">
-      <PageHero title={c.h1}>
-        {c.heroText ? <p className="pg-lead">{c.heroText}</p> : null}
+      <PageHero title={c.h1} updated={c.lastUpdated}>
+        {c.heroText ? <p className="pg-lead">{inline(c.heroText)}</p> : null}
       </PageHero>
       <Container>
         <div className="contact-grid">

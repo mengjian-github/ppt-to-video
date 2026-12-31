@@ -1,4 +1,4 @@
-import { Container, Section } from "@/components/Layout";
+import { Container, Section, inline } from "@/components/Layout";
 import { SiteChrome } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 import {
@@ -15,6 +15,7 @@ export function PrivacyPage({ content, config }: NativeRouteProps) {
   const c = content as unknown as {
     h1: string;
     heroText?: string;
+    lastUpdated?: string;
     ctas?: Cta[];
     sections: ContentSection[];
     faq?: FaqItem[];
@@ -22,8 +23,8 @@ export function PrivacyPage({ content, config }: NativeRouteProps) {
   const toc = c.sections.filter((s) => s.title);
   return (
     <SiteChrome config={config} currentPath="/privacy/">
-      <PageHero title={c.h1}>
-        {c.heroText ? <p className="pg-lead">{c.heroText}</p> : null}
+      <PageHero title={c.h1} updated={c.lastUpdated}>
+        {c.heroText ? <p className="pg-lead">{inline(c.heroText)}</p> : null}
       </PageHero>
       <div className="legal-layout">
         <Container>
