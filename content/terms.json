@@ -1,0 +1,105 @@
+{
+  "title": "Ppt to Video Terms of Use",
+  "description": "The terms for using Ppt to Video: what the site does, what you may use it for, and the points on ownership, liability and independence from Microsoft.",
+  "h1": "Ppt to Video terms of use",
+  "heroText": "These terms set out the deal when you use Ppt to Video: what the site does, what you may use it for, and what we are and are not responsible for. By using the site you accept them. What happens to your deck is on the [privacy page](/privacy/).",
+  "ctas": [
+    {
+      "label": "Read the privacy page",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "What the service is",
+      "body": "Ppt to Video converts a PowerPoint deck into an MP4 video in your own browser. It is an independent tool, not a service from Microsoft.",
+      "items": [
+        {
+          "title": "Independent site",
+          "body": "Ppt to Video is an independent site and is not affiliated with, endorsed by or sponsored by Microsoft. PowerPoint and its file formats are Microsoft's; the names are used only to describe what the tool does."
+        },
+        {
+          "title": "Your files",
+          "body": "Your deck stays on your device during conversion. You keep every right to your slides, images and narration, and to the video the converter makes from them."
+        },
+        {
+          "title": "What the tool does",
+          "body": "The converter reads a PPTX file and renders each slide, in presentation order, to an MP4 with no watermark added. It does not edit your slides or change their content."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "What you may use it for",
+      "body": "Use the converter for decks you have the right to turn into video. The rest is ordinary: be fair to other users and to the site.",
+      "items": [
+        {
+          "title": "Your own content",
+          "body": "You are responsible for holding the rights to the slides, images, music and narration you put through the converter and for what the resulting video is used for."
+        },
+        {
+          "title": "No misuse",
+          "body": "Do not try to break the site, overload it, resell the converter as your own, or use it to make or distribute unlawful material."
+        },
+        {
+          "title": "Third-party content",
+          "body": "If your deck contains work owned by someone else, you need their permission before exporting it or publishing the video."
+        }
+      ]
+    },
+    {
+      "id": "liability",
+      "title": "Liability and changes",
+      "body": "The converter is offered as it is. We try to make it accurate, but we do not promise a particular result for any one deck.",
+      "items": [
+        {
+          "title": "No warranty",
+          "body": "The site is provided without warranties of any kind. Some decks render differently depending on the fonts and media they use; the pages on [support and troubleshooting](/support/) explain where that can happen."
+        },
+        {
+          "title": "Limits of liability",
+          "body": "To the extent the law allows, we are not liable for indirect losses arising from use of the site, including lost slides or lost revenue."
+        },
+        {
+          "title": "Changes to these terms",
+          "body": "We may update these terms. The version on this page is the one that applies, and a paid plan keeps the terms it was bought under until it renews."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do you own the videos I make?",
+      "answer": "No. You keep every right to your slides and to the video the converter makes. We never receive a copy, because the conversion happens on your device."
+    },
+    {
+      "question": "Is Ppt to Video a Microsoft product?",
+      "answer": "No. It is an independent site and has no affiliation with, endorsement from or sponsorship by Microsoft."
+    },
+    {
+      "question": "What law governs these terms?",
+      "answer": "The terms are governed by the law of the place the site owner is established, and a dispute goes first through the contact form so it can be answered directly."
+    },
+    {
+      "question": "Does the converter work with strict browser privacy settings?",
+      "answer": "Yes. The conversion runs inside the page, so a hardened browser or an extension that blocks third-party requests does not stop it. Closing the tab ends the session, and nothing of the deck is sent anywhere."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Ppt to Video terms of use",
+    "description": "The terms for using Ppt to Video: what the site does, what you may use it for, and the points on ownership, liability and independence.",
+    "author": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "mainEntityOfPage": "https://ppttovideo.net/terms/"
+  }
+}

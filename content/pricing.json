@@ -1,0 +1,182 @@
+{
+  "title": "Ppt to Video Pricing — Pro and Studio Plans",
+  "description": "Ppt to Video plans: Pro $9 a month, Studio $19 a month. Convert PowerPoint to MP4 free in your browser, no watermark. Cancel any time.",
+  "h1": "Ppt to Video pricing",
+  "heroText": "Plans for people who turn decks into video often — trainers, teachers, marketers and anyone who needs a finished file they can hand to someone else. Converting a deck stays free and runs in your browser; a paid plan raises the limits on how big a deck can be and how many exports you get each month. Pick the plan that fits your month, pay securely, and cancel whenever you like.",
+  "ctas": [
+    {
+      "label": "Start with Pro",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Start with Studio",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Choose your plan",
+      "body": "Two paid plans, each billed monthly or yearly. Yearly billing costs less over the year, and both carry the same features — the difference is the size of the deck and the number of exports.",
+      "items": [
+        {
+          "title": "Pro",
+          "body": "$3 for your first month, then $9 a month (new customers only). Billed $90 yearly, about $7.50 a month — save 17% against the monthly price. Up to 100 slides per deck and 60 exports a month. Most popular."
+        },
+        {
+          "title": "Studio",
+          "body": "$19 a month, or $190 yearly at about $15.83 a month — save 17% against the monthly price. Up to 300 slides per deck and 200 exports a month."
+        },
+        {
+          "title": "Free",
+          "body": "$0. Convert a deck in your browser with no account and no upload. Keep your slides, slide timings and narration; the paid plans are what raise the slide and export limits."
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "What separates the plans",
+      "body": "The engine is the same on both paid plans — the table shows the two limits that change and the price you pay for them.",
+      "table": {
+        "caption": "Pro and Studio compared",
+        "columns": [
+          "Pro",
+          "Studio"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Slides per deck",
+              "100"
+            ],
+            "status": "working",
+            "recordKey": "plan-slides-per-deck",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://ppttovideo.net/pricing/"
+          },
+          {
+            "cells": [
+              "Exports per month",
+              "60"
+            ],
+            "status": "working",
+            "recordKey": "plan-exports-per-month",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://ppttovideo.net/pricing/"
+          },
+          {
+            "cells": [
+              "Price, billed monthly",
+              "$9 a month"
+            ],
+            "status": "working",
+            "recordKey": "plan-price-monthly",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://ppttovideo.net/pricing/"
+          },
+          {
+            "cells": [
+              "Price, billed yearly",
+              "$90 a year"
+            ],
+            "status": "working",
+            "recordKey": "plan-price-yearly",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://ppttovideo.net/pricing/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "billing",
+      "title": "Billing, cancelling and refunds",
+      "body": "Monthly plans renew each month until you cancel; yearly plans renew once a year until you cancel. You can cancel from your account at any time, and your plan stays active until the end of the period you paid for. Unused time is handled under the [refund policy](/refund/), and the [terms of use](/terms/) set out the rest of the agreement.",
+      "items": [
+        {
+          "title": "What you pay today",
+          "body": "Your first charge is the price on the card. The intro price on Pro covers your first month only; from the second month Pro bills at its regular price."
+        },
+        {
+          "title": "When your plan ends",
+          "body": "Cancelling stops the next charge. Your limits stay as they are until the end of the billing period you already paid for."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need a paid plan to convert a deck?",
+      "answer": "No. The converter runs free in your browser and needs no account or upload. A paid plan raises the deck and export limits, so it is for people who convert often or work with larger decks."
+    },
+    {
+      "question": "Can I cancel a monthly plan?",
+      "answer": "Yes, any time. Cancelling stops the next charge and your limits stay active until the end of the month you already paid for."
+    },
+    {
+      "question": "Can I cancel a yearly plan?",
+      "answer": "Yes. Yearly plans stop renewing when you cancel, and time you have not used can be refunded under the refund policy."
+    },
+    {
+      "question": "What happens to my files if my plan ends?",
+      "answer": "Your presentations are only ever processed in your own browser, so nothing you converted is stored with the plan. Ending a plan leaves your files where they already are — on your device."
+    },
+    {
+      "question": "Is the intro price on Pro available to existing customers?",
+      "answer": "No. The first month at $3 is for new customers only; renewals and returning customers pay the regular monthly or yearly price."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Ppt to Video subscription",
+    "description": "Paid Ppt to Video plans that raise the slides-per-deck and monthly export limits of the free browser converter.",
+    "brand": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Pro monthly",
+        "description": "$9 a month after the first month at $3 for new customers only.",
+        "price": "9",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://ppttovideo.net/pricing/"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro yearly",
+        "price": "90",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://ppttovideo.net/pricing/"
+      },
+      {
+        "@type": "Offer",
+        "name": "Studio monthly",
+        "price": "19",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://ppttovideo.net/pricing/"
+      },
+      {
+        "@type": "Offer",
+        "name": "Studio yearly",
+        "price": "190",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://ppttovideo.net/pricing/"
+      }
+    ]
+  }
+}

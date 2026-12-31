@@ -1,0 +1,68 @@
+{
+  "title": "Ppt to Video Cookies — What the Site Stores",
+  "description": "Ppt to Video sets no advertising or tracking cookies. The editor needs a little local storage to hold your session; here is what it keeps and how to clear it.",
+  "h1": "Cookies on Ppt to Video",
+  "heroText": "Ppt to Video does not run advertising or tracking cookies, and nothing about your slides is put in one. The page below lists the small amount of storage the site and the converter use, and how you can clear it.",
+  "ctas": [
+    {
+      "label": "Back to the converter",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-we-set",
+      "title": "What we set and why",
+      "body": "There are only two kinds of storage on the site, and neither carries your deck.",
+      "items": [
+        {
+          "title": "Editor storage",
+          "body": "The converter keeps a little data in your browser while a tab is open, so a reload does not lose the slide order or timings you set. It is cleared when you close the tab or clear your browser data."
+        },
+        {
+          "title": "Sign-in storage",
+          "body": "If you buy a plan and sign in, a small session cookie keeps you signed in so the billing page and your limits know who you are. It expires when you sign out."
+        },
+        {
+          "title": "No advertising cookies",
+          "body": "We do not use advertising, remarketing or third-party analytics cookies. No profile of your browsing is built by this site."
+        }
+      ]
+    },
+    {
+      "id": "your-control",
+      "title": "Controlling storage",
+      "body": "You can clear what the site has stored in your browser at any time; the converter works without it.",
+      "items": [
+        {
+          "title": "Clear site data",
+          "body": "Your browser's site settings let you delete stored data for ppttovideo.net. Deleting it signs you out if you were signed in."
+        },
+        {
+          "title": "Blocking cookies",
+          "body": "Blocking cookies keeps the converter working but will stop a signed-in session from being remembered between visits."
+        },
+        {
+          "title": "Read more",
+          "body": "What the converter does with your files is on the [privacy page](/privacy/), and the agreement itself is in the [terms of use](/terms/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookies on Ppt to Video",
+    "description": "Ppt to Video sets no advertising or tracking cookies; the editor uses a little local storage.",
+    "author": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "mainEntityOfPage": "https://ppttovideo.net/cookies/"
+  }
+}

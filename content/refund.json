@@ -1,0 +1,101 @@
+{
+  "title": "Ppt to Video Refund and Cancellation Policy",
+  "description": "Cancel a Ppt to Video plan at any time. Unused time on a yearly plan can be refunded; the intro month is for new customers only. Here is how to ask.",
+  "h1": "Refunds and cancellations",
+  "heroText": "You can cancel a Ppt to Video plan whenever you want. This page explains what happens to the time you have paid for, when a refund applies, and how to ask for one. If you have a billing question that is not answered here, the [support page](/support/) says how to reach us.",
+  "ctas": [
+    {
+      "label": "Back to pricing",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a plan",
+      "body": "Cancelling stops the next charge. Your plan stays active to the end of the period you already paid for, and your deck and export limits stay as they were until then.",
+      "items": [
+        {
+          "title": "Monthly plans",
+          "body": "Cancel any time before the next charge date. You keep the rest of the month you paid for and are not billed again."
+        },
+        {
+          "title": "Yearly plans",
+          "body": "Cancel any time. The plan runs to the end of the year you paid for unless you ask for a refund of the unused part, as below."
+        },
+        {
+          "title": "How to cancel",
+          "body": "The billing page in your account cancels the plan; if you cannot reach it, write through the [contact form](/contact/) and ask for the cancellation."
+        }
+      ]
+    },
+    {
+      "id": "refunds",
+      "title": "When a refund applies",
+      "body": "A refund covers time you have paid for and not used. It does not cover time already spent converting.",
+      "items": [
+        {
+          "title": "Unused yearly time",
+          "body": "If you cancel a yearly plan, we refund the unused months on request. The amount is the yearly price divided by twelve for each whole month left."
+        },
+        {
+          "title": "The intro month",
+          "body": "The first month at the discounted price on Pro is a single discounted month for new customers. If you cancel before it renews, there is nothing further to refund."
+        },
+        {
+          "title": "A failed conversion",
+          "body": "If the converter cannot produce a video you can play, you can ask for your charge back for that period. Tell us the deck and what went wrong through the form."
+        }
+      ]
+    },
+    {
+      "id": "how-to-ask",
+      "title": "How to ask for a refund",
+      "body": "One message is enough — write through the [contact form](/contact/) with the account email and the month you want refunded.",
+      "items": [
+        {
+          "title": "What to include",
+          "body": "The email you signed up with, the plan and the date of the last charge. Add the invoice number if you have it."
+        },
+        {
+          "title": "How long it takes",
+          "body": "We answer within a few working days. A refund is returned to the payment method you paid with; your bank adds its own processing time."
+        },
+        {
+          "title": "The agreement",
+          "body": "These terms sit inside the [terms of use](/terms/); the rest of the purchase is described on the [pricing page](/pricing/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I get a refund on a monthly plan?",
+      "answer": "Cancel before the next charge and you keep the month you already paid for. A refund is normally given only for unused yearly time or for a charge where the converter could not make a playable video."
+    },
+    {
+      "question": "If I cancel, do I lose my converted videos?",
+      "answer": "No. Any video you already exported is a file in your own downloads folder, and nothing about it is held in the plan or the account."
+    },
+    {
+      "question": "What if I forgot to cancel?",
+      "answer": "Write to us within a few days of the charge through the contact form. If the plan was not used in that period we will usually refund it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Refunds and cancellations",
+    "description": "Cancel a Ppt to Video plan at any time; unused yearly time can be refunded.",
+    "author": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "mainEntityOfPage": "https://ppttovideo.net/refund/"
+  }
+}

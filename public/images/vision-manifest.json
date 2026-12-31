@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31T09:29:28.487Z",
+  "assets": {
+    "/images/lecture-hall-screening.png": {
+      "path": "/images/lecture-hall-screening.png",
+      "width": 1733,
+      "height": 1300,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Empty auditorium with rows of dark seats facing a stage, projection screens, and an overhead lighting rig; a drum kit sits on the stage.",
+      "subjectTags": [
+        "auditorium",
+        "lecture-hall",
+        "empty-seats",
+        "stage",
+        "projection-screen",
+        "indoor"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-31T09:29:28.487Z",
+      "sourceEtag": "a918ee8a8315086c4d8b82fd902a97c9"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-31T09:29:28.487Z"
+  }
+}

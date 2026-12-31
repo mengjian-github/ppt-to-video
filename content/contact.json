@@ -1,0 +1,72 @@
+{
+  "title": "Contact Ppt to Video",
+  "description": "Reach the Ppt to Video team through the message form: a result that looks wrong, a missing feature, a billing question or a privacy request.",
+  "h1": "Contact Ppt to Video",
+  "heroText": "Write to us through the message form on this page. Tell us what the deck did and what you expected, and the message lands where it can be answered. There is no address or phone number to wait for — the form is the way in.",
+  "ctas": [
+    {
+      "label": "Open the message form",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-say",
+      "title": "What to tell us",
+      "body": "The more of these you include, the fewer messages it takes. Use the form below and pick the subject that matches.",
+      "items": [
+        {
+          "title": "A conversion result that looks wrong",
+          "body": "Name the slide, what you expected and what appeared instead. Say whether it happened in preview or in the exported file."
+        },
+        {
+          "title": "A feature you need",
+          "body": "Describe the job, not a control: the deck you have, the video you need and the step that is missing."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "Include the email you signed up with, the plan name and the month of the charge. The [pricing page](/pricing/) lists what each plan includes."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Say what you want deleted or sent to you. The [privacy page](/privacy/) explains what the site holds."
+        }
+      ]
+    },
+    {
+      "id": "cannot-help",
+      "title": "What this form is not for",
+      "body": "Some messages are better sent elsewhere, and this desk cannot act on them.",
+      "items": [
+        {
+          "title": "Your PowerPoint file",
+          "body": "We do not need the deck itself, and we cannot open and edit it for you. Describe the problem and, if it helps, attach a screenshot of the preview."
+        },
+        {
+          "title": "Another product",
+          "body": "Subscriptions, licences and files from other converters or stock libraries are outside what this site can answer."
+        },
+        {
+          "title": "Microsoft themselves",
+          "body": "Questions about PowerPoint itself go to Microsoft. This site is an independent tool and is not affiliated with Microsoft."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Ppt to Video",
+    "description": "Reach the Ppt to Video team through the message form.",
+    "author": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "mainEntityOfPage": "https://ppttovideo.net/contact/"
+  }
+}

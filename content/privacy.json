@@ -1,0 +1,120 @@
+{
+  "title": "Ppt to Video Privacy — Your File Stays on Your Device",
+  "description": "Ppt to Video converts slides entirely in your browser. Your deck is never uploaded, never stored and never analysed. No account, no tracking of private content.",
+  "h1": "Ppt to Video privacy: your file never leaves your device",
+  "heroText": "When you convert a deck on Ppt to Video, the file is read and rendered by your own browser. The slides never travel to a server, so your file privacy is the default rather than a setting: there is nothing for us to keep, log or share. This page says exactly what that means and what little the site does keep so it can work.",
+  "ctas": [
+    {
+      "label": "Convert a deck now",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "local",
+      "title": "Your deck stays on your device",
+      "body": "The converter reads the PPTX file in your browser, builds each slide from the text, images, geometry and backgrounds inside it, and encodes the MP4 on your machine. The file never leaves the device, and the result is written straight back to your downloads folder.",
+      "items": [
+        {
+          "title": "No upload",
+          "body": "A converted deck is never sent to a server. That is why no account is needed and why nothing about your slides can be retained."
+        },
+        {
+          "title": "No retention",
+          "body": "We hold no copy of your presentations and no history of what you converted. If you close the tab, the file is gone from the page."
+        },
+        {
+          "title": "No analysis of private content",
+          "body": "Nothing in your deck is read by an outside service or model. There is no analytics of your slide text, images or narration."
+        },
+        {
+          "title": "A real MP4, built locally",
+          "body": "The video is encoded as H.264 video in an MP4 container by your own browser, with AAC audio if you added narration. We never see the deck or the file that comes out of it."
+        }
+      ]
+    },
+    {
+      "id": "what-we-keep",
+      "title": "What the site does keep",
+      "body": "The site itself needs a little information to serve the pages and take a payment. None of it is your deck.",
+      "items": [
+        {
+          "title": "Server logs",
+          "body": "Like most sites, our host records a request line (address, page, time) so the pages load and abuse can be blocked. Logs do not contain your slides."
+        },
+        {
+          "title": "Payments",
+          "body": "If you buy a plan, the payment provider handles the checkout and card details. We receive the status of the payment and the account it belongs to."
+        },
+        {
+          "title": "Contact messages",
+          "body": "What you write through the [contact form](/contact/) is stored so we can answer it, and is kept only as long as it takes to answer."
+        }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "Your choices",
+      "body": "Because your conversions never leave the device, most privacy requests are already answered. For the bits that do reach us, you can ask to see them or have them removed.",
+      "items": [
+        {
+          "title": "Access and deletion",
+          "body": "Ask through the [contact form](/contact/) for a copy of what you wrote or for a request to delete it, and we will act on it within the period the law requires."
+        },
+        {
+          "title": "What a conversion leaves behind",
+          "body": "A finished MP4 stays in your downloads folder, where only you can reach it. The site keeps no record that you made it."
+        },
+        {
+          "title": "Reading the terms",
+          "body": "The rest of the agreement, including how disputes work, is in the [terms of use](/terms/), and what the site stores on your device is on the [cookies page](/cookies/)."
+        }
+      ]
+    },
+    {
+      "id": "what-stays-here",
+      "title": "What stays here",
+      "body": "",
+      "items": [
+        {
+          "title": "A real MP4, built locally",
+          "body": "The file you download is a real MP4: H.264 video, plus AAC audio when your deck has narration or sound. There is no watermark on the frame and no server copy anywhere."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is my presentation uploaded when I convert it?",
+      "answer": "No. The whole conversion runs in your browser. Your PPTX file is read on your device, and the MP4 is written on your device. Nothing about the slides is sent to us or to any third party."
+    },
+    {
+      "question": "Do you keep a copy of my video?",
+      "answer": "No. There is no copy to keep — the MP4 is saved directly to your downloads folder and never passes through our servers."
+    },
+    {
+      "question": "Do you use analytics or tracking on the converter?",
+      "answer": "The converter does not track the content of your deck or what you convert. The site keeps only ordinary server logs and the records needed to run payments and answer messages."
+    },
+    {
+      "question": "Can I ask you to delete what you have about me?",
+      "answer": "Yes. Write through the contact form with the email you used and ask. We remove what we hold — a message thread or a payment record — within the period the law requires."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Ppt to Video privacy: your file never leaves your device",
+    "description": "Ppt to Video converts slides entirely in your browser. Your deck is never uploaded, never stored and never analysed.",
+    "author": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "mainEntityOfPage": "https://ppttovideo.net/privacy/"
+  }
+}

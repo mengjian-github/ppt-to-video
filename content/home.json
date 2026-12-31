@@ -1,0 +1,461 @@
+{
+  "title": "Ppt to Video — Free PowerPoint to Video Converter, No Upload",
+  "description": "Turn a PowerPoint deck into a real MP4 in your browser: ppt to video done locally, no upload, no watermark, slide timings and your own narration.",
+  "h1": "PPT to Video — PowerPoint to MP4 in Your Browser",
+  "heroText": "Your PowerPoint deck becomes a real MP4 here, on this page, without uploading a byte. Drop a .pptx in: Ppt to Video reads it in your browser, shows every slide in presentation order with its text, images, shape geometry and backgrounds intact, and encodes an H.264 video file you can save. Free, anonymous, no watermark. The free export is 720p, up to 15 slides a deck and 3 exports a month.",
+  "ctas": [
+    {
+      "label": "Choose a PowerPoint file",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the ppt to video conversion works",
+      "body": "Five steps, all on your device, from the file you pick to the video you save. A ppt to video converter that has nothing to upload is fast because there is nobody else in the line.",
+      "steps": [
+        {
+          "title": "Read the deck in presentation order",
+          "body": "PPTX parsing happens in your browser: the slide list is read from the presentation's own relationships, so a deck whose slide IDs were reordered in PowerPoint still comes out in the order the presenter sees."
+        },
+        {
+          "title": "Rebuild each slide at its stored geometry",
+          "body": "Boxes, shapes, lines, text runs and pictures are redrawn at their stored positions and sizes on a stage that keeps the deck's aspect ratio, with background fills and background images behind them. Text boxes keep their margins, alignment and wrapping, so a title sits where it sat in PowerPoint."
+        },
+        {
+          "title": "Check the filmstrip before you export",
+          "body": "Every slide appears in the filmstrip in order, and you can drag a thumbnail to move it or reorder a slide you changed your mind about. Nothing is encoded until you press Export, so a wrong order costs nothing to fix."
+        },
+        {
+          "title": "Set slide timings and add narration audio",
+          "body": "Each slide gets its own timing in seconds; slides default to 3. If you have recorded a voice track on your own device, attach it as the narration audio, and the voice is cut to the slides in the order you set."
+        },
+        {
+          "title": "Encode the frames in the browser and save the MP4",
+          "body": "Browser video encoding uses the encoder your browser already contains: each slide becomes H.264 frames, narration becomes AAC audio, and a local muxer writes both into one MP4. A deck with no audio is saved with a video track only. The [WebCodecs API](https://developer.mozilla.org/en-US/docs/Web/API/WebCodecs_API) is the browser interface that makes this possible."
+        },
+        {
+          "title": "Verify, cancel, or try again",
+          "body": "A progress bar shows each slide as it is encoded, with a cancel button that stops the job cleanly and a retry button that starts it again. When the file is ready, Ppt to Video decodes its own output and checks the frame count, duration, image dimensions and audio track before it offers the download. Edit a slide, a timing or the file afterwards and the previous download link is invalidated at once, so no stale video can be saved by mistake."
+        }
+      ]
+    },
+    {
+      "id": "what-you-get",
+      "title": "What the saved MP4 looks like",
+      "body": "You get a single MP4 file, not a web page and not a WebM renamed: the container, the codec and the frame list are checked before the link appears.",
+      "items": [
+        {
+          "title": "A duration you chose",
+          "body": "The length of the video is the sum of the slide timings you set in the filmstrip, so a 10-slide lesson at 6 seconds each runs exactly one minute of finished ppt to video."
+        }
+      ],
+      "steps": [
+        {
+          "title": "What the video is good for",
+          "body": "A lecture you want students to watch before class, a supplier briefing emailed as a single attachment, a slide set played on a projector that has no PowerPoint, or a clip dropped into a learning platform. None of these need an animation; they need the slides, in order, with your voice over them."
+        },
+        {
+          "title": "Narration, recorded where you sit",
+          "body": "No microphone is built into this page and no synthetic voice is offered. Record on your phone, a headset or a desk microphone, save it as an MP3, M4A or WAV file, and attach it when you export. Ppt to Video trims or pads the track to the total slide time you set, encodes it as AAC and pairs it with the H.264 picture frames."
+        },
+        {
+          "title": "Sizes it comes out at",
+          "body": "The free export writes a 720p frame, which suits a classroom screen or a shared link. The paid plans write 1080p and 4K frames of the same slides, useful when a deck is projected in a hall or shown on a large television. The slide layout does not change between them; only the pixel dimensions of each encoded frame do."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example: a 6-slide class summary",
+      "body": "Here is what happens with a real deck a teacher would drop in, and what came back when we ran it.",
+      "steps": [
+        {
+          "title": "Reading the result back",
+          "body": "Download the file and check the three things that matter: it plays to the end, the length matches the timing sum, and the last slide is visible as the final frame. If any of those is off, reopen the page, check the filmstrip order and the per-slide seconds, then export once more."
+        }
+      ]
+    },
+    {
+      "id": "on-your-device",
+      "title": "Why this is faster and safer than an upload",
+      "body": "The work happens on the machine that already has the file, which moves the job out of a queue and keeps the deck out of anyone's storage.",
+      "items": [
+        {
+          "title": "No queue, no per-run cost to the owner",
+          "body": "Rendering starts when you press Export and finishes when your own machine finishes. Since no server does the work, the ppt to video job never waits behind anyone, and the free tier still gives three real exports a month without a watermark."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What this converter does not do",
+      "body": "Any converter leaves some parts of a deck behind. Here is what Ppt to Video drops, flags or refuses, so nothing goes missing quietly.",
+      "items": [
+        {
+          "title": "Old .ppt files are not read",
+          "body": "The legacy .ppt format is a different binary container from the XML-based .pptx. Open it in PowerPoint, Keynote or LibreOffice, save a copy as .pptx, then run that copy through the ppt to video tool."
+        },
+        {
+          "title": "Animations and transitions do not play",
+          "body": "A slide is a still frame for its full timing. Morphs, builds and transition effects are listed as unsupported elements on the flagged list before you export, not blended into the video."
+        },
+        {
+          "title": "Some elements are flagged, not silently dropped",
+          "body": "SmartArt, charts, embedded objects, OLE controls, macros and remote links are reported per slide. The slide still renders from what can be read, and the list says exactly what it will not show so you can decide."
+        },
+        {
+          "title": "A missing font is substituted",
+          "body": "Text keeps its position, size and colour, but a font that is not installed on the machine you are using falls back to a similar system face. Numbers and punctuation can shift a little."
+        },
+        {
+          "title": "Some formats are drawn as a placeholder",
+          "body": "Images in AVIF, EMF or WMF are marked as unsupported elements instead of being guessed at. Converting them to PNG in PowerPoint before export gives the cleanest result."
+        },
+        {
+          "title": "A PDF fallback is offered instead",
+          "body": "When a slide depends on an element this tool cannot draw, export a PDF fallback rendered on your device. The PDF keeps the slide exactly as PowerPoint laid it out, and you can drop that page into another tool or share it directly."
+        },
+        {
+          "title": "Very large files are refused up front",
+          "body": "A deck over about 150 MB, or one with hundreds of large photos, is refused with a clear message instead of being allowed to fail at the end of a long encode."
+        }
+      ]
+    },
+    {
+      "id": "compatibility",
+      "title": "Which devices can encode",
+      "body": "The export depends on an encoder the browser provides, so older and mobile browsers may not offer one.",
+      "items": [
+        {
+          "title": "Try it before you commit a big deck",
+          "body": "Drop the smallest real deck you have first: a title slide, one photo slide and one text slide. If that ppt to video run exports and plays, the encoder on this machine works and the larger file will too. Slide previews cost nothing to look at, so testing the order this way tells you exactly how your own browser behaves."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Your file never leaves your device",
+      "body": "Nothing you drop here is uploaded. The deck, your narration audio and the finished MP4 stay in this browser tab.",
+      "items": [
+        {
+          "title": "No upload and no server copy",
+          "body": "PPTX parsing, frame rendering and MP4 encoding all run on APIs built into your browser. There is no upload request to this site and no copy on a server to delete later."
+        },
+        {
+          "title": "No accounts and no tracking",
+          "body": "No sign-in stands between you and a private deck, and the page sets no advertising or tracking cookies. The only network activity is loading the page itself; file privacy here is a property of the architecture, not a policy promise."
+        },
+        {
+          "title": "Only your own device keeps anything",
+          "body": "Close the tab and what you loaded is gone unless you save it. The paid plans add a project library that keeps timings and narration on this device between sessions. Read the [privacy policy](/privacy/) for the specifics."
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "When something goes wrong",
+      "body": "Most conversion problems come from a handful of causes, and each one has a plain fix.",
+      "items": [
+        {
+          "title": "The export button is disabled",
+          "body": "The device or browser has no encoder, or the file failed the first read. The message above the button names which one, and the [support page](/support/) walks through both cases for the ppt to video export."
+        },
+        {
+          "title": "A slide came out wrong",
+          "body": "Open the flagged list before exporting: it names the slide and the unsupported element. If the slide depends on an exact look, export the PDF fallback and use that instead, or fix the element in PowerPoint and try again."
+        },
+        {
+          "title": "The video has no sound",
+          "body": "Ppt to Video encodes no audio track unless you attach a narration file in the filmstrip. A deck exported without narration is a valid silent MP4, not a failure."
+        },
+        {
+          "title": "The encode stalls",
+          "body": "Press cancel and then retry on the same file. If it stalls twice at the same slide, that slide likely holds an oversized image; shrink it in PowerPoint and try once more."
+        }
+      ]
+    },
+    {
+      "id": "plans",
+      "title": "Free to use, paid when a deck outgrows it",
+      "body": "The free export needs no account and adds no watermark. Plans exist for larger decks, higher resolution and a batch queue: see [plans and pricing](/pricing/) for the details and the exact prices.",
+      "items": [
+        {
+          "title": "Pro",
+          "body": "$9 a month, or $90 a year: 1080p, a priority encode, decks up to 100 slides, 60 exports a month and a commercial use licence. The first month is $3 for new customers. A batch queue lets you line up several decks and let them run."
+        },
+        {
+          "title": "Studio",
+          "body": "$19 a month, or $190 a year: 4K, decks up to 300 slides, 200 exports a month, a larger batch queue, a saved project library that keeps timings and narration on this device, and priority email support. The encode still runs on your machine, exactly as the free export does."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compared with a cloud converter",
+      "body": "Cloud converters and this page differ in one point: where the arithmetic happens. A cloud converter copies your deck to its own machine; this ppt to video page never sends it.",
+      "table": {
+        "caption": "Where a cloud converter and Ppt to Video differ",
+        "columns": [
+          "Question",
+          "Cloud converter",
+          "Ppt to Video"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Where the file goes",
+              "Uploaded to the vendor's server and stored there",
+              "Stays inside your own browser tab; the request is never made"
+            ],
+            "status": "working",
+            "recordKey": "cloud-vs-local-file",
+            "evidenceRefs": [
+              "ev_098"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://automate.video/"
+          },
+          {
+            "cells": [
+              "Watermark on the free tier",
+              "automate.video stamps its logo and withholds MP4 download until a paid plan",
+              "None on the free export or any plan"
+            ],
+            "status": "working",
+            "recordKey": "cloud-vs-local-watermark",
+            "evidenceRefs": [
+              "ev_098",
+              "ev_093"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://automate.video/"
+          },
+          {
+            "cells": [
+              "Free ceiling",
+              "HeyGen free: three videos a month, each capped at one minute, watermarked",
+              "720p, 15 slides, three exports a month, no mark"
+            ],
+            "status": "working",
+            "recordKey": "cloud-vs-local-free",
+            "evidenceRefs": [
+              "ev_093"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://heygen.com/pricing"
+          },
+          {
+            "cells": [
+              "What the video holds",
+              "An AI presenter recites a script; the layout may be redrawn",
+              "Your own slides, geometry, photographs and voice, faithfully"
+            ],
+            "status": "working",
+            "recordKey": "cloud-vs-local-content",
+            "evidenceRefs": [
+              "ev_098"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://automate.video/"
+          },
+          {
+            "cells": [
+              "Minimum price of the tool",
+              "SlideSpeak Premium $29 a month; HeyGen Creator $29 a month",
+              "$9 a month, $3 first month for new buyers"
+            ],
+            "status": "working",
+            "recordKey": "cloud-vs-local-price",
+            "evidenceRefs": [
+              "ev_361",
+              "ev_093"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://slidespeak.co/pricing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "preparing-a-deck",
+      "title": "Preparing a deck that converts cleanly",
+      "body": "Five minutes of tidying in PowerPoint before you hand a deck to a ppt to video tool saves a re-export later. These habits cover almost every problem teachers and sales people run into.",
+      "steps": [
+        {
+          "title": "Flatten anything exotic",
+          "body": "Right-click a SmartArt diagram, chart or grouped illustration and choose Paste as Picture. A bitmap travels perfectly; the live object is the part that gets flagged. WordArt, 3D rotation and glow effects can also be pasted as images if the look matters more than the editability."
+        },
+        {
+          "title": "Embed, never link",
+          "body": "A photograph inserted from a cloud drive or a network folder is a link, not a file, and the link breaks the moment the deck opens on another machine. In PowerPoint use Picture from File, or the Insert Pictures dialog's option to embed the source, so each image travels inside the .pptx."
+        },
+        {
+          "title": "Give every slide a flat background",
+          "body": "Solid fills, gradient fills and a single background picture convert exactly. Patterned fills, texture tiles and watermarks on the slide master can be dropped. If a background is a design element rather than content, paint it as one full-bleed photograph instead."
+        },
+        {
+          "title": "Check the typeface you picked",
+          "body": "A typeface that came with Office, such as Calibri, Arial, Georgia or Segoe UI, is present on nearly every machine. A downloaded display font is not, and will be swapped for a default. If the wording must look identical, set the headline text in one of the standard faces or paste it as a picture."
+        },
+        {
+          "title": "Save as .pptx, not .ppt",
+          "body": "The older .ppt container is not read here. In PowerPoint choose Save As and pick PowerPoint Presentation (.pptx); the 2007-and-later format keeps your layout intact. Do the same in Keynote or LibreOffice if the file started there."
+        },
+        {
+          "title": "Trim the edges of the deck",
+          "body": "Delete hidden slides, note-only slides and empty back covers before exporting: each one still costs seconds of video. Renumber nothing by hand, because the tool already reads the real presentation order regardless of the numbers."
+        }
+      ]
+    },
+    {
+      "id": "who-it-is-for",
+      "title": "Who this page is built for",
+      "body": "Teachers, lecturers, consultants and anyone who has a deck that must play without PowerPoint in the room. For each of them the ppt to video path below is the same: drop the file, set the seconds, export.",
+      "items": [
+        {
+          "title": "A lecturer with a term of decks",
+          "body": "Set each slide's seconds, record one voice track per lecture, export once and post the MP4 to the course site. The free tier takes fifteen slides at a time; Pro stretches to a hundred and a batch queue lines several weeks of files up together."
+        },
+        {
+          "title": "A consultant sending a proposal",
+          "body": "A client will open an MP4 on a phone long before they open a .pptx. Exporting locally keeps the pricing tables and the client's name out of any vendor's storage, which is the reason most of these decks never get sent to a cloud converter."
+        },
+        {
+          "title": "A conference speaker with a hall projector",
+          "body": "Projector laptops often carry an old copy of PowerPoint or none at all. An MP4 at 1080p plays from any video app; the speaker keeps a copy that does not depend on the venue's software."
+        },
+        {
+          "title": "A student finishing a group project",
+          "body": "No account, no email, no card. Drop the shared deck, pull each slide's timing to match the narration the group recorded on a phone, and save the finished file straight to the disk."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I turn a PowerPoint file into an MP4?",
+      "answer": "Choose a .pptx file on this page, check the slide order and set each slide's timing in the filmstrip, optionally add a narration audio file, then press Export. The MP4 is produced by your browser and saved from the download link; nothing is uploaded at any step."
+    },
+    {
+      "question": "Is the exported video watermarked?",
+      "answer": "No watermark is added, on the free plan or a paid plan. The video carries exactly what your slides carry, and the free tier is a real export, not a preview."
+    },
+    {
+      "question": "Can I use the video for a class or a client?",
+      "answer": "That depends on the plan. The free plan is for personal use; commercial use, including client and classroom videos, comes with the paid plans listed on [plans and pricing](/pricing/)."
+    },
+    {
+      "question": "Will my timings be lost if I close the tab?",
+      "answer": "Yes, unless your plan includes the saved project library. The free tool keeps settings only for the current tab, so a deck you set up and left is not restored when you come back tomorrow."
+    },
+    {
+      "question": "What happens if I change a slide after exporting?",
+      "answer": "The download link from the previous export is invalidated at once, so you cannot save a video that no longer matches the slide order or timing you are looking at."
+    },
+    {
+      "question": "Does it work on a phone?",
+      "answer": "Not reliably. Encoding needs a desktop browser the encoder supports; phones and older browsers usually lack it. The page tells you when your device cannot run the export, and the PDF fallback still works there."
+    },
+    {
+      "question": "What is the difference between this tool and an AI video generator?",
+      "answer": "An AI video generator rewrites your slides into a new video with an avatar or a synthetic voice. Ppt to Video keeps your deck as designed: your text, your images, your geometry, your own narration. Nothing is invented and nothing is restyled."
+    },
+    {
+      "question": "Can I reorder slides before exporting?",
+      "answer": "Yes. Drag a thumbnail in the filmstrip to move it, then export; the video follows the filmstrip order, not the order of the slide IDs in the file."
+    },
+    {
+      "question": "What do I do with a slide that has a chart or SmartArt?",
+      "answer": "The flagged list names the slide and the element. Those elements are drawn as far as they can be read, and if the exact look matters, export the PDF fallback and use that page instead, or convert the element to a picture in PowerPoint before exporting."
+    },
+    {
+      "question": "Does the site keep the deck?",
+      "answer": "No. No byte of the deck or the narration leaves your browser: there is no upload, no server-side copy and no analytics on file content. Closing the tab discards what you loaded."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://ppttovideo.net/#app",
+        "name": "Ppt to Video",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser",
+        "description": "Converts a PowerPoint .pptx deck into an MP4 video in the browser, with slide timings and narration, without uploading the file.",
+        "url": "https://ppttovideo.net/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Ppt to Video",
+          "url": "https://ppttovideo.net/"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://ppttovideo.net/#webpage",
+        "url": "https://ppttovideo.net/",
+        "name": "Ppt to Video — Free PowerPoint to Video Converter, No Upload",
+        "isPartOf": {
+          "@id": "https://ppttovideo.net/#app"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ppttovideo.net/#faq",
+        "@id_dup": "https://ppttovideo.net/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I turn a PowerPoint file into an MP4?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose a .pptx file on this page, check the slide order and set each slide's timing in the filmstrip, optionally add a narration audio file, then press Export. The MP4 is produced by your browser and saved from the download link; nothing is uploaded at any step."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the exported video watermarked?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No watermark is added, on the free plan or a paid plan. The video carries exactly what your slides carry, and the free tier is a real export, not a preview."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the video for a class or a client?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "That depends on the plan. The free plan is for personal use; commercial use, including client and classroom videos, comes with the paid plans."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will my timings be lost if I close the tab?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, unless your plan includes the saved project library. The free tool keeps settings only for the current tab, so a deck you set up and left is not restored when you come back tomorrow."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work on a phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not reliably. Encoding needs a desktop browser the encoder supports; phones and older browsers usually lack it. The page tells you when your device cannot run the export, and the PDF fallback still works there."
+            }
+          }
+        ]
+      }
+    ],
+    "_replace": true
+  }
+}

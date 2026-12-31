@@ -1,0 +1,16 @@
+{
+  "available": [
+    "/images/lecture-hall-screening.png",
+    "/images/vision-manifest.json",
+    "/images/entities/cloud-vs-local-file.svg",
+    "/images/entities/cloud-vs-local-watermark.svg",
+    "/images/entities/cloud-vs-local-free.svg",
+    "/images/entities/cloud-vs-local-content.svg",
+    "/images/entities/cloud-vs-local-price.svg",
+    "/images/entities/plan-slides-per-deck.svg",
+    "/images/entities/plan-exports-per-month.svg",
+    "/images/entities/plan-price-monthly.svg",
+    "/images/entities/plan-price-yearly.svg"
+  ],
+  "missing": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Ppt to Video",
+  "short_name": "Ppt to Video",
+  "description": "Free PPT to video converter: turn a PowerPoint (.pptx) into MP4 right in your browser. No upload, no watermark, no sign-up. Preview slides, set timings, add narration.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e9f2f0",
+  "theme_color": "#e9f2f0",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

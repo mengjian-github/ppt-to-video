@@ -1,0 +1,95 @@
+{
+  "title": "Ppt to Video Support — Help and Troubleshooting",
+  "description": "Something wrong with a conversion? Here is what to write about, what to include so it can be fixed, and what the support desk cannot help with.",
+  "h1": "Ppt to Video support and troubleshooting",
+  "heroText": "If a deck does not convert the way you expect, or the exported MP4 will not play, this page says what to tell us so it can actually be fixed. Most conversion problems come down to a handful of causes, listed below.",
+  "ctas": [
+    {
+      "label": "Write to support",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "write-about",
+      "title": "What to write about",
+      "body": "One message per subject, sent through the [contact form](/contact/). Each kind has its own list of details that make it fixable.",
+      "items": [
+        {
+          "title": "A conversion that failed",
+          "body": "A deck that shows an error instead of a video, or stops partway. Include the browser and version, the file size and what happened on screen."
+        },
+        {
+          "title": "A video that looks wrong",
+          "body": "A slide with missing text, a photo that dropped, the wrong order, the wrong slide timings or the wrong duration. Say which slide and what you expected to see."
+        },
+        {
+          "title": "A browser that cannot encode",
+          "body": "A message that the browser cannot finish the file, or a preview that never appears. Tell us the browser, the device and how large the deck is."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Ask for a copy or deletion of a message thread or a payment record through the same form; the [privacy page](/privacy/) explains what we hold."
+        }
+      ]
+    },
+    {
+      "id": "common-causes",
+      "title": "Common causes",
+      "body": "A few fixed things account for most reports. Check them before writing.",
+      "items": [
+        {
+          "title": "Unsupported slide content",
+          "body": "Highly animated transitions, embedded video, SmartArt and charts that PowerPoint draws itself are the usual gaps. The tool flags these rather than exporting a blank slide."
+        },
+        {
+          "title": "Missing assets and fonts",
+          "body": "A deck that links to an image stored elsewhere, or uses a font the device does not have, can render differently. Embed the media in the deck and check the preview before export."
+        },
+        {
+          "title": "A legacy .ppt file",
+          "body": "An old PowerPoint export in the binary .ppt format is not the .pptx format the converter reads. Open it in PowerPoint and save it as .pptx, or export the slides to PDF and use the PDF fallback."
+        },
+        {
+          "title": "A file that is too large",
+          "body": "Very large decks or long narration tracks take more memory than the tab allows. Split the deck or shorten the narration."
+        }
+      ]
+    },
+    {
+      "id": "cannot-help",
+      "title": "What support cannot help with",
+      "body": "Support answers questions about Ppt to Video itself. A few things fall outside that.",
+      "items": [
+        {
+          "title": "Editing your deck",
+          "body": "We do not edit PowerPoint files, fix broken slides or design your presentation. The converter turns a deck into video as it is."
+        },
+        {
+          "title": "Microsoft or Office problems",
+          "body": "PowerPoint licensing, add-ins and account problems are Microsoft's to answer. This site is not affiliated with Microsoft."
+        },
+        {
+          "title": "Another product's licence",
+          "body": "We cannot help with a subscription, refund or licence bought from a different converter or from a stock library."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Ppt to Video support and troubleshooting",
+    "description": "What to write about, what to include, and what the support desk cannot help with.",
+    "author": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ppt to Video"
+    },
+    "mainEntityOfPage": "https://ppttovideo.net/support/"
+  }
+}
