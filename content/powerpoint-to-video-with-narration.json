@@ -1,0 +1,222 @@
+{
+  "title": "PowerPoint to Video With Narration — Use Your Own Recorded Voice",
+  "description": "Turn PowerPoint to video with narration: attach a voice track you recorded, set slide timings, and export a local MP4 with AAC audio. No upload, no watermark.",
+  "h1": "PowerPoint to Video With Narration Using Your Own Voice Track",
+  "heroText": "PowerPoint to video with narration, done on your own device, is the job this page is built around: your slides, your timing, and the voice track you already recorded, wrapped into one MP4 you can play anywhere. The converter sits at the top of this page, so the first thing you see is the tool and an editable preset rather than a pitch. Load a .pptx, set slide timings in seconds, attach an MP3, M4A or WAV narration file, and export. The audio is fitted to your timeline and encoded as AAC; the video is H.264. Nothing is uploaded and no account is needed. Everything below explains the PowerPoint to video with narration workflow, the numbers to expect and the limits to check.",
+  "ctas": [
+    {
+      "label": "Open the narration converter",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the reproducible preset",
+      "href": "#narration-preset"
+    }
+  ],
+  "sections": [
+    {
+      "id": "narration-problem",
+      "title": "What the narration problem actually is",
+      "body": "The specific problem behind PowerPoint to video with narration is narrower than general conversion, and naming it makes the choices obvious. You already have a recorded voice track — captured on a phone, a headset or a classroom microphone — and you need it riding on the slides as a single playable video. You are not asking for an AI voice, and you are not recording a live screen capture. Simple converters handle that narrated case badly: they export silent slides, or they accept audio and then loop it, drop it or ignore your timings. The local route here treats the narration file as a first-class input, fits it to the slide timeline you set, and encodes it as the audio track of the MP4. For the silent version of the same job, the [PPT to MP4 converter](/ppt-to-mp4/) explains what a silent versus narrated export contains. This page stays on PowerPoint to video with narration. The workflow assumes three things: a .pptx deck you can save, timings you choose in seconds, and one audio file recorded before export. Everything else follows from those three inputs, and none of them require an account or a server upload.",
+      "items": [
+        {
+          "title": "Your recording stays yours",
+          "body": "The narration file is read in the browser tab, trimmed or padded to your slide timing, and encoded locally. It is never uploaded to a server to be voiced, transcribed or stored, which matters when the recording is a lesson, a client walkthrough or an unreleased briefing."
+        },
+        {
+          "title": "One voice track fitted to one timeline",
+          "body": "The converter expects a single audio file, not per-slide clips. It fits that track to the total slide time — cutting the end if it runs long, padding with silence if it stops short. That is why PowerPoint to video with narration starts with your timings, not with your audio length, and why the duration rarely moves when you swap the recording."
+        }
+      ]
+    },
+    {
+      "id": "narration-preset",
+      "title": "Use the tool first: a reproducible narration preset",
+      "body": "The converter on this screen is the same local engine used elsewhere on the site; no new engine was built for this page. Above the notes you can load your own deck or the built-in sample, change timings, attach narration and export. The preset below is the one to repeat whenever you test PowerPoint to video with narration on a new device, because it uses fixed values you can compare against the measured result the tool reports. If you want the plain tool page without this narration-specific brief, the [home page](/) carries the main conversion flow and the same drop zone, filmstrip and narration controls.",
+      "items": [
+        {
+          "title": "Preset values, with units",
+          "body": "Deck: the built-in 6-slide sample .pptx, or your own .pptx. Slide timing: 3 seconds per slide, which is the default. Total timeline: 6 slides × 3 seconds = 18 seconds = 0:18. Alternative setting: 6 seconds per slide gives 6 × 6 = 36 seconds = 0:36. Narration: one recorded voice file as MP3, M4A or WAV. Expected output with narration: MP4, H.264 video plus AAC audio, with measured duration equal to your timing sum. Expected output without narration: MP4 with no audio track. Those are the starting settings for PowerPoint to video with narration, and they are editable before every run."
+        },
+        {
+          "title": "Editable after every run",
+          "body": "Change a slide count, swap the audio or alter one slide's seconds and the previous download is invalidated at once. Re-export and read the measured status line: frame count, duration, pixel dimensions and whether audio was found. The preset is a starting point, not a lock, and testing PowerPoint to video with narration on the sample costs no upload and no account."
+        }
+      ]
+    },
+    {
+      "id": "recording-the-voice-track",
+      "title": "Recording the voice track before you convert",
+      "body": "The local converter does not open your microphone and does not synthesise a voice, so recording happens before PowerPoint to video with narration. Use whatever you already have: a phone voice-memo app, a headset on a laptop, or a USB microphone. Speak at a steady pace, leave a short gap at the start, and export the recording as MP3, M4A or WAV. If you recorded narration inside desktop PowerPoint with Slide Show > Record Slide Show, remember that this local tool reads a separate audio file rather than the embedded per-slide narration in the .pptx; export or re-record the audio to a single file first, or use PowerPoint's own export when per-slide recordings are essential. Microsoft's official steps for [recording a slide show with narration and timings](https://support.microsoft.com/en-us/office/record-a-slide-show-with-narration-and-slide-timings-0b9502c6-5f6c-40ae-b1e7-e47d8741161c) cover that desktop route.",
+      "items": [
+        {
+          "title": "Match the script to the timings",
+          "body": "Write roughly one short paragraph per slide and read it aloud while watching a clock. A 15-word sentence usually takes about 5 seconds; trim words rather than speeding up the delivery, because the audio is fitted to the timeline you set rather than the other way around."
+        },
+        {
+          "title": "Export one file, not many",
+          "body": "For this route, join per-slide recordings into one track, or simply record the whole talk in one pass. The converter expects a single audio file and applies it across the sequence, which keeps PowerPoint to video with narration predictable."
+        },
+        {
+          "title": "Check the format and the level",
+          "body": "MP3, M4A and WAV are the formats named on the page. Listen once in headphones, confirm the volume is audible and the start is not clipped. A quick listen prevents a silent MP4 that looks fine in the file list."
+        }
+      ]
+    },
+    {
+      "id": "step-by-step",
+      "title": "PowerPoint to video with narration, step by step",
+      "body": "Follow these six steps once, and the same sequence works for every deck. The steps describe the local route, which keeps PowerPoint to video with narration on your device from the first file pick to the final download.",
+      "steps": [
+        {
+          "title": "Save the deck as .pptx",
+          "body": "Open the deck in PowerPoint, Keynote or LibreOffice and save a copy as PowerPoint Presentation (.pptx). Legacy .ppt files are refused by the local parser, so this step avoids a dead end. Close the deck once it is saved."
+        },
+        {
+          "title": "Load the deck or the built-in sample",
+          "body": "Drop the .pptx into the page or click the sample button. The filmstrip shows slides in presentation order with thumbnails, and the status line reports the slide count and current duration in minutes and seconds."
+        },
+        {
+          "title": "Set seconds per slide",
+          "body": "Set the seconds field. The default is 3 seconds per slide; the tool accepts values from 0.5 to 60 seconds in 0.5-second steps. Check the total shown, for example 6 slides × 3 seconds = 18 seconds = 0:18."
+        },
+        {
+          "title": "Attach the narration file",
+          "body": "Choose an MP3, M4A or WAV from your device. The file name appears beside the narration control, and this is the point where PowerPoint to video with narration becomes literal: slide time on one side, your voice track on the other. The audio is fitted to the total timeline during export — trimmed if it is longer, padded if it is shorter."
+        },
+        {
+          "title": "Export the MP4",
+          "body": "Press the primary export button. Progress reports each stage, and on success the page shows measured duration, dimensions, frame count and audio status before the download link appears. If the browser cannot encode H.264, the tool names the problem rather than producing a broken file."
+        },
+        {
+          "title": "Download and play it once",
+          "body": "Save the MP4 and play it start to finish. Confirm the first and last slide, the duration against your timing sum, and the voice track — then check the file on the device you will send it to if you can."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: 6 slides, 18 seconds, one narration file",
+      "body": "Here is a reproducible run for PowerPoint to video with narration using only values the page exposes. Input: the built-in 6-slide sample deck, which carries timings totalling 18 seconds at the default 3 seconds per slide. Settings: narration attached as one WAV file recorded on the same machine, with no other controls changed. Result to expect: an MP4 with H.264 video and an AAC audio track, measured duration 0:18, audio status reported as present, and frame count and pixel dimensions read back from the decoded file rather than assumed. If you instead set 6 seconds per slide, the timeline becomes 6 slides × 6 seconds = 36 seconds = 0:36; on export, a shorter narration is padded with silence and a longer one is trimmed to 36 seconds. With narration removed, the same export becomes a silent MP4 with no audio track at all. Those figures — seconds for timings, 6 for slide count, 0:18 and 0:36 for duration, and an on/off audio status — are the numbers worth writing down before you test PowerPoint to video with narration on another browser or laptop.",
+      "items": [
+        {
+          "title": "Why the duration stays fixed",
+          "body": "The slide timings define the timeline. Narration is fitted into that timeline rather than extending it, so the measured duration should match the sum of the per-slide seconds within normal frame rounding."
+        },
+        {
+          "title": "What can vary by device",
+          "body": "Export speed and encoded file size depend on your hardware, the deck images and the audio length. The measured duration and audio presence should not vary. That makes duration and audio status the stable checks for PowerPoint to video with narration across machines."
+        }
+      ]
+    },
+    {
+      "id": "free-local-vs-cloud",
+      "title": "Free local conversion versus cloud-paid narration tools",
+      "body": "The free-versus-paid distinction is simple, and it is also the main decision behind PowerPoint to video with narration. On this site the conversion itself is local: the .pptx is parsed, the slides are drawn, the narration is fitted and the MP4 is encoded in your browser tab. There is no upload and no server copy. The free tier covers 720p output, decks up to 15 slides and 3 exports a month, with no watermark and no account. Paid plans on this site add higher resolution, larger decks and more exports — see [plans and pricing](/pricing/) for the current figures — but they still run the same local pipeline rather than sending your deck away. Upload-based cloud services are a different category: you send the deck and audio to their servers, the render happens there, and free tiers commonly cap length or slide count, watermark the output or push you toward a paid plan. Those services can be useful for motion-heavy decks or generated voices, but their terms, prices and retention rules change; read the vendor's own page before uploading a confidential deck.",
+      "items": [
+        {
+          "title": "Free and local",
+          "body": "No account, no upload, no watermark, and the file stays on the machine that made it. The trade-off is that your own device must handle H.264 encoding, and long decks take as long as your hardware takes."
+        },
+        {
+          "title": "Paid and remote",
+          "body": "For PowerPoint to video with narration on a cloud service, you upload the deck and audio and download a rendered file. You get server-side rendering and often AI voices, but you accept upload, account, watermark and plan limits that the vendor can change without notice."
+        },
+        {
+          "title": "Our paid plans are still local",
+          "body": "Pro and Studio raise resolution, slide count and monthly exports and add a batch queue, while the deck still never leaves your browser. If the free ceiling is enough for your deck, the free tier is genuinely free."
+        }
+      ]
+    },
+    {
+      "id": "verification-checklist",
+      "title": "Verification checklist before sharing the MP4",
+      "body": "Run this checklist after every PowerPoint to video with narration export. It takes about one minute and catches the failures that look fine in a file browser but show up on someone else's screen.",
+      "items": [
+        {
+          "title": "Play from start to finish",
+          "body": "Confirm the first slide appears immediately and the last slide is present, not black or cut off."
+        },
+        {
+          "title": "Compare duration to timings",
+          "body": "Add your per-slide seconds and compare with the measured duration shown by the tool and the player. Small rounding is normal; a long gap means timings or audio changed."
+        },
+        {
+          "title": "Confirm the audio track",
+          "body": "Listen for the narration where you expect it. A silent MP4 is valid when you attached no narration, but a silent file after attaching one is a failed export worth repeating."
+        },
+        {
+          "title": "Check the last spoken sentence",
+          "body": "If the voice stops early, the audio was longer than the timeline and got trimmed; if the voice ends before the last slide, it was shorter and padded with silence. Adjust timings and export again."
+        },
+        {
+          "title": "Test on the target device",
+          "body": "Open the MP4 on the phone, laptop or learning platform where it will be played. That is the real check for PowerPoint to video with narration, beyond what any decoder reports on the machine that made it."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "Limitations to know before the export",
+      "body": "This route is honest about what it does not do, and PowerPoint to video with narration inherits those limits. None of them is hidden behind the export button, but each one is worth checking against your deck before you spend time on a recording.",
+      "items": [
+        {
+          "title": "Embedded per-slide narration is not extracted",
+          "body": "If the narration lives inside the .pptx as recorded timings and per-slide audio, this local tool does not pull it out. Bring a separate audio file, or use desktop PowerPoint's own export for embedded recordings."
+        },
+        {
+          "title": "Animations, transitions and SmartArt",
+          "body": "Slides are exported as still images held for their timing. Animations and transitions do not play; SmartArt, charts and some image formats are flagged per slide rather than invented. If motion is the point, the [PowerPoint export guide](/powerpoint-export-guide/) compares the routes that reproduce it."
+        },
+        {
+          "title": "Old .ppt files are refused",
+          "body": "Save a copy as .pptx first. The local parser does not read the legacy binary format."
+        },
+        {
+          "title": "Fonts may substitute",
+          "body": "A font not installed on your device falls back to a similar face, shifting line breaks slightly. Check slides with tight text boxes."
+        },
+        {
+          "title": "The timeline trims or pads narration",
+          "body": "The narration is fitted to the total slide time, not mapped slide by slide. If one slide needs a long pause, reflect that in the per-slide timings before you record, or split the deck. That fitting behaviour is central to PowerPoint to video with narration here, and it is worth planning around rather than fighting."
+        },
+        {
+          "title": "Needs a capable browser",
+          "body": "H.264 encoding support is checked before work starts. On a browser without it, the tool reports the reason; desktop browsers are the safer choice for long decks."
+        }
+      ]
+    },
+    {
+      "id": "where-next",
+      "title": "Where to go next",
+      "body": "If you need the main converter and the full set of notes, start on the [home page](/). For the silent conversion details and output checks, the [PPT to MP4 converter page](/ppt-to-mp4/) explains what the saved file contains, frame by frame. For built-in PowerPoint export, screen recording and how they compare with this local route, read the [PowerPoint export guide](/powerpoint-export-guide/). Each page covers a different part of PowerPoint to video with narration, and all three point back to the same local tool."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I record my voice inside this page?",
+      "answer": "No. There is no microphone capture and no synthetic voice. Record on your own device, export MP3, M4A or WAV, and attach the file. The converter fits it to your timings and encodes it as AAC — that is the narration half of PowerPoint to video with narration here."
+    },
+    {
+      "question": "Does it matter if my audio is longer than the slides?",
+      "answer": "Yes, in that the end is trimmed to the total timeline. If the track is shorter, the remainder is padded with silence. Set slide timings first, then check for PowerPoint to video with narration that the last spoken sentence lands before the final slide."
+    },
+    {
+      "question": "Is this route free?",
+      "answer": "The local conversion is free, with no account and no watermark, within the free tier limits of 720p, 15 slides per deck and 3 exports a month. Paid plans on this site raise those limits but still run locally. Upload-based cloud narration tools have their own pricing and free-tier rules, so check their pages before you send a deck."
+    },
+    {
+      "question": "Why is my MP4 silent?",
+      "answer": "Most likely no narration file was attached, or the attached file failed to decode. Without narration the converter deliberately writes a video-only MP4. Reattach a known-good MP3 or WAV, export again and read the audio status in the measured output."
+    },
+    {
+      "question": "Can I use this for a narrated deck with animation?",
+      "answer": "The local route holds each slide as a still frame, so animation and transitions are lost. If motion matters more than local processing, use desktop PowerPoint's export or a screen recording. For plain narrated slides, the local route is faster and keeps the deck on your device."
+    },
+    {
+      "question": "Which page covers the silent version?",
+      "answer": "The [PPT to MP4 page](/ppt-to-mp4/) covers silent export and file checks. This page covers PowerPoint to video with narration specifically, and the [PowerPoint export guide](/powerpoint-export-guide/) compares the heavier desktop route."
+    }
+  ]
+}
