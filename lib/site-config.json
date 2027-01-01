@@ -258,6 +258,17 @@
       "navLabel": "PPT to MP4",
       "lastModified": "2027-01-01",
       "canonical": "/ppt-to-mp4/"
+    },
+    {
+      "path": "/powerpoint-to-video-with-narration/",
+      "contentKey": "powerpoint-to-video-with-narration",
+      "role": "tool_variant",
+      "title": "PowerPoint to Video With Narration — Use Your Own Recorded Voice",
+      "description": "Turn PowerPoint to video with narration: attach a voice track you recorded, set slide timings, and export a local MP4 with AAC audio. No upload, no watermark.",
+      "index": true,
+      "navLabel": "Narrated Video",
+      "lastModified": "2027-01-01",
+      "canonical": "/powerpoint-to-video-with-narration/"
     }
   ],
   "nav": [
