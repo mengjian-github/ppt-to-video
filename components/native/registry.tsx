@@ -8,6 +8,7 @@ import { HomePage } from "./HomePage";
 import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
 import { PowerPointExportGuidePage } from "./PowerPointExportGuidePage";
+import { PowerPointToVideoWithNarrationPage } from "./PowerPointToVideoWithNarrationPage";
 import { PptToMp4Page } from "./PptToMp4Page";
 import { PricingPage } from "./PricingPage";
 import { PrivacyPage } from "./PrivacyPage";
@@ -30,6 +31,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/powerpoint-export-guide/": PowerPointExportGuidePage,
+  "/powerpoint-to-video-with-narration/": PowerPointToVideoWithNarrationPage,
   "/ppt-to-mp4/": PptToMp4Page,
   "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
