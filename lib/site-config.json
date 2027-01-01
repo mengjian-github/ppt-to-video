@@ -247,6 +247,17 @@
       "navLabel": "Export Guide",
       "lastModified": "2026-12-31",
       "canonical": "/powerpoint-export-guide/"
+    },
+    {
+      "path": "/ppt-to-mp4/",
+      "contentKey": "ppt-to-mp4",
+      "role": "tool_variant",
+      "title": "PPT to MP4 Converter — Free, No Upload, No Watermark",
+      "description": "Convert PPT to MP4 locally: drop a .pptx, set slide timings, add narration, then check the MP4's duration, frames, size and audio before you download.",
+      "index": true,
+      "navLabel": "PPT to MP4",
+      "lastModified": "2027-01-01",
+      "canonical": "/ppt-to-mp4/"
     }
   ],
   "nav": [
@@ -257,6 +268,10 @@
     {
       "label": "Export Guide",
       "href": "/powerpoint-export-guide/"
+    },
+    {
+      "label": "PPT to MP4",
+      "href": "/ppt-to-mp4/"
     },
     {
       "label": "Support",
