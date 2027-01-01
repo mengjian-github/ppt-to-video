@@ -1,0 +1,129 @@
+{
+  "title": "PPT to MP4 Converter — Free, No Upload, No Watermark",
+  "description": "Convert PPT to MP4 locally: drop a .pptx, set slide timings, add narration, then check the MP4's duration, frames, size and audio before you download.",
+  "h1": "Convert PPT to MP4 locally and check the saved file",
+  "heroText": "Drop a .pptx — or load the built-in sample — and get a real MP4 rendered on your own device, with slide timings and optional narration built in. Nothing is uploaded, no account is needed, and the file carries no watermark. The converter stays at the top of this page; the notes below explain exactly what the saved file contains and how to check it before you send it on.",
+  "ctas": [
+    {
+      "label": "Read the no-upload promise",
+      "href": "/privacy/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-mp4-contains",
+      "title": "What the saved MP4 actually contains",
+      "body": "The file you download is a genuine MP4 container, not a renamed WebM. Inside it:\n\n- **Video:** H.264, one frame per slide position, sized to match the aspect ratio of your deck. A widescreen deck produces a widescreen file; a 4:3 deck produces a 4:3 file. Nothing is stretched or letterboxed to a fixed preset.\n- **Audio:** AAC, present only when you attach a narration file. With no narration the MP4 has no audio track at all, which keeps silent decks small and predictable.\n- **Duration:** the sum of your per-slide timings, in the order the slide strip shows them.\n\nBefore the download button appears, the converter decodes the finished file locally and reports what it measured — frame count, duration, pixel dimensions and whether an audio track was found. Those numbers come from the file itself, not from what you asked for, so a mismatch between the two is visible to you before you copy the MP4 anywhere. This ppt to mp4 pipeline runs entirely in the browser tab: the deck is parsed, rendered, encoded and verified on your machine, so there is no upload step, no account and no watermark.",
+      "items": [
+        {
+          "title": "Frame size follows the deck, not a preset",
+          "body": "The converter reads the slide dimensions stored in the .pptx and scales the output to that ratio. You do not pick 720p or 1080p; the file matches the deck you brought. If you need a specific resolution, set the slide size in your presentation software and export again."
+        },
+        {
+          "title": "The file is verified before you can download it",
+          "body": "Measuring the output is part of the export, not a separate step. The reported frame count, duration, dimensions and audio status are read back from the encoded file, which is also how a broken encode or a stalled browser tab gets caught."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: the 5-slide new-hire welcome deck",
+      "body": "The fastest way to see the whole ppt to mp4 conversion is the sample the converter ships with. Click **Try a sample** and an original 5-slide new-hire welcome deck loads into the editor — a title slide with text and a shape, content slides mixing text and photos, and closing slides. Each slide arrives with its own timing, totalling 15 seconds.\n\nRun the export and watch two things happen in order. First, the progress indicator moves through the slides in the order shown in the filmstrip. Second, and more useful, the measurement panel fills with the figures the converter just decoded from the finished file: the measured duration, the pixel dimensions, the frame count and the audio status. With no narration attached, the audio line reads as silent — the deck's 15 seconds of timings become a video-only MP4.\n\nNow attach a narration WAV recorded on your own device, export again, and the audio line reports a track. The narration is trimmed or padded to the 15 seconds of slide time, so the second file's measured duration stays where the timings put it even when the recording was longer or shorter. That is the editable loop this page is built around: change a timing, attach or remove narration, export, and read the numbers. Every figure you see on screen is measured from the file, so treat the panel as the result rather than the target.",
+      "items": [
+        {
+          "title": "What to look for on the sample",
+          "body": "The 15-second total is the sum of the per-slide settings, not a target the encoder aims at loosely. If the measured duration has moved away from the sum of your timings, something in the deck or the browser is worth a second look before you share the file."
+        },
+        {
+          "title": "Why the sample exists",
+          "body": "It gives you a complete ppt to mp4 run with a known 15-second input before you trust the tool with a deck you care about. If the sample measures correctly on your device, your own .pptx will behave the same way."
+        }
+      ]
+    },
+    {
+      "id": "timings-and-narration",
+      "title": "Timings and your own narration",
+      "body": "Two controls decide how long the MP4 runs and whether it has sound.\n\n**Per-slide seconds.** Each slide in the strip takes its own duration, 3 seconds by default, adjustable per slide. The total is simply their sum, so a deck where one slide needs eight seconds and the rest need two gets a video that reflects that shape rather than a uniform slideshow. Reorder a slide and the timings travel with it.\n\n**Narration.** Attach an MP3, M4A or WAV recorded on your own device. The file is fitted to the timeline you have already made — trimmed if it runs long, padded if it stops short — and encoded as the AAC track inside the MP4. The converter does not record from your microphone and does not generate a synthetic voice; you bring the audio, it places it against your timings.\n\nTogether the two controls make the difference between a click-through and a narrated handout: slide timings set the pace, and your own recorded explanation rides on top of them as the MP4's second stream.",
+      "items": [
+        {
+          "title": "Recording narration before you export",
+          "body": "Record on the phone, laptop or recorder you already have, export it as MP3, M4A or WAV, and attach it here. Because the file is cut or padded to fit, you do not need to hit the total duration exactly — but you do need the slide timings set first, since they are what the audio is fitted to."
+        },
+        {
+          "title": "Silent or narrated, chosen on purpose",
+          "body": "Leaving narration off gives you a clean, smaller MP4 with no audio track at all, which is the right choice for a deck that will be discussed live. Attaching a file makes the narration stream part of the download, so the saved ppt to mp4 file carries your voice with your slides."
+        }
+      ]
+    },
+    {
+      "id": "check-the-output",
+      "title": "Check the MP4 on a phone and on a desktop",
+      "body": "Download appears only after the local check, but a quick play-through in the places you will send it is still worth the minute it takes — it catches the things a decoder cannot, like a background colour that looks wrong on a phone screen.\n\n**On the phone.** Open the file from your downloads or share sheet and let it play without touching anything. Confirm it starts on the first slide, reaches the last slide you exported, and stays on screen for roughly the length you set. If you attached narration, turn the volume up and confirm you hear it where you placed it. A phone that refuses to play the file at all is a signal to open it on a computer and check the reported figures again.\n\n**On the desktop.** Play it in the default player and check the same four things: start, finish, duration, sound. Then confirm the file is a real MP4 rather than something renamed — a player's file inspector will show the container as MP4 (H.264 video, AAC audio when narrated). If a tool shows WebM instead, do not rename it to MP4 to force the issue.",
+      "items": [
+        {
+          "title": "What to confirm on both devices",
+          "body": "Starts on the first slide · reaches the last slide · runs for the length your timings add up to · plays sound only where narration was attached. Those four checks match the figures the converter reported after export, so any disagreement is worth a second export."
+        },
+        {
+          "title": "A real MP4, not a renamed WebM",
+          "body": "Some browsers can only encode WebM. The converter reports that before export rather than silently producing a file with the wrong extension, and it will not label a WebM as an MP4. If you see a refusal with a reason, that is the tool protecting you from a file that would fail to open later."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits you should know before you convert",
+      "body": "This ppt to mp4 converter is honest about what it will not do, so the file you get back does not surprise you.\n\n- **SmartArt, animations, transitions, 3D and external links** are flagged on the slide that carries them rather than reproduced. The slide still exports, with the flagged element reported separately, which tells you whether to export at all or reach for a different route.\n- **Legacy .ppt files** are not parsed locally. Save the file as .pptx in your presentation software, or use the PDF fallback path the converter offers, and the export proceeds as normal.\n- **H.264 encoding support** is checked on your device before any work starts. If the browser cannot encode H.264, the converter says so plainly and explains why instead of failing silently partway through.\n- **Over-limit files or long slide counts** are reported up front as well, so you are not waiting through a progress bar that cannot finish.\n\nNone of this is a warning to avoid the tool — it is the difference between an honest converter and one that quietly drops a deck's animations and hopes you do not notice. Where a deck sits outside these limits, a different route is usually the better fit.",
+      "items": [
+        {
+          "title": "When PowerPoint's own export is the better route",
+          "body": "If your deck depends on animation, transitions or SmartArt, or you want recorded click timings and a specific resolution, desktop PowerPoint's built-in export is still the stronger tool. Our guide compares the routes and gives the official steps: PowerPoint export guide (/powerpoint-export-guide/)."
+        },
+        {
+          "title": "Nothing leaves your device",
+          "body": "Parsing, rendering, encoding and verification all happen in the browser tab. That is what makes the converter free and accountless, and it is written down in full on the privacy page (/privacy/) — including what the tool does not collect."
+        }
+      ]
+    },
+    {
+      "id": "why-local",
+      "title": "Why a local ppt to mp4 conversion is the point",
+      "body": "Most converters work by uploading your deck to a server, rendering it there, and sending the MP4 back. That arrangement is why so many of them impose limits, stamp watermarks on a free tier, or need an account. The file that mattered enough to be password-protected or simply withheld from a public drive gets handed to a third party before anyone has watched the video.\n\nThis converter takes the other arrangement. The browser tab does the parsing, rendering, encoding and verification, so your deck never crosses the network on the way to an MP4. There is no free-versus-paid distinction to weigh: the page is free, without a paid tier behind it, because there is no server-side cost to recoup. The trade-off is a real one — your device does the work, so a weak H.264 encoder can stop the export with a reason, and long decks take as long as your hardware takes. That is a fair exchange for a file that never left the machine it was made on.\n\nIf you came here needing a plain conversion from a .pptx to an MP4 with no upload, you are already at the right tool.",
+      "items": [
+        {
+          "title": "Free means free",
+          "body": "There is no account, no watermark and no paid plan to upgrade to. What the page gives is the whole product; nothing is held back behind a sign-in or a checkout."
+        },
+        {
+          "title": "One more place to start",
+          "body": "The converter also lives on the home page (/), which is where a ppt to mp4 conversion begins if you arrived without this page's notes. Everything here refers to the same embedded tool."
+        }
+      ]
+    },
+    {
+      "id": "start-again",
+      "title": "Ready to convert",
+      "body": "You have the whole picture: the file is one H.264 MP4 with AAC narration when you attach one, duration follows your timings, and the converter measures the finished file before showing the download. The remaining step is the tool at the top of this page."
+    },
+    {
+      "id": "troubleshooting-flagged-deck",
+      "title": "When a deck is flagged or a file is over the limit",
+      "body": "The flag list and the sample export cover most decks. Two things still catch people out, and both are worth knowing before you press export rather than after.\n\n**A legacy .ppt that will not open.** Older PowerPoint files saved with the .ppt extension are not parsed locally, so the converter will not read them. Save a copy as .pptx in PowerPoint, or run the deck through the PDF fallback, which renders each page to video. This is the one place where a ppt to mp4 conversion needs a step first, and it takes a minute.\n\n**A file or slide count over the limit.** Over-limit files and decks with too many slides are stopped at the door with a message, not silently trimmed. If you are near the limit, splitting the deck into two exports and joining them later keeps every slide.\n\n**No H.264 encoder.** The check runs before export and tells you plainly that this device cannot encode H.264, with the reason shown. On those devices nothing is approximated or renamed; go to the PowerPoint export route instead.\n\n**An export you edit halfway through.** Change a slide's timing, reorder the strip or swap the file, and the previous download is invalidated at once. Re-export and read the measured result again — the old numbers describe a file that no longer matches what is on the stage."
+    },
+    {
+      "id": "when-powerpoint-export-is-better",
+      "title": "When PowerPoint's own export is the better route",
+      "body": "A local ppt to mp4 converter wins when you have no desktop PowerPoint, or when the deck should not leave your device. It loses when the deck depends on motion the converter deliberately does not reproduce.\n\nIf a presentation leans on SmartArt, animations, transitions, 3D objects or external links, those are flagged rather than recreated, and the MP4 will show the slide without them. PowerPoint's own export is built for exactly those cases. Our [PowerPoint export guide](/powerpoint-export-guide/) walks through that route and where it fits.\n\nUse the converter for static slides, text, shapes and photos, where the output is the deck as drawn, with timings and narration you set. Use PowerPoint export when the motion is the point, and choose the converter when the file must stay on your machine. Either way the notes above tell you what to check in the file you keep."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does the converter refuse to export on some devices?",
+      "answer": "Because H.264 encoding is a capability of the browser on that device, and it is checked before any work begins. When it is missing, the converter reports that outright with a reason rather than producing a broken file. A desktop browser is the safer choice for long decks."
+    },
+    {
+      "question": "Can I record my narration inside the converter?",
+      "answer": "No. There is no built-in microphone and no synthetic voice. You record on your own device, export it as MP3, M4A or WAV, and attach that file; the converter fits it to your slide timings and encodes it as AAC."
+    }
+  ]
+}
