@@ -1,6 +1,6 @@
 {
-  "title": "Ppt to Video — Free PowerPoint to Video Converter, No Upload",
-  "description": "Turn a PowerPoint deck into a real MP4 in your browser: ppt to video done locally, no upload, no watermark, slide timings and your own narration.",
+  "title": "Ppt to Video — Free PowerPoint to MP4 in Your Browser, No Upload, No Watermark",
+  "description": "Convert PowerPoint to MP4 free in your browser: ppt to video with no upload, no watermark. Your slides, timings and narration become a real MP4 you can save.",
   "h1": "PPT to Video — PowerPoint to MP4 in Your Browser",
   "heroText": "Your PowerPoint deck becomes a real MP4 here, on this page, without uploading a byte. Drop a .pptx in: Ppt to Video reads it in your browser, shows every slide in presentation order with its text, images, shape geometry and backgrounds intact, and encodes an H.264 video file you can save. Free, anonymous, no watermark. The free export is 720p, up to 15 slides a deck and 3 exports a month.",
   "ctas": [
@@ -403,7 +403,7 @@
         "@type": "WebPage",
         "@id": "https://ppttovideo.net/#webpage",
         "url": "https://ppttovideo.net/",
-        "name": "Ppt to Video — Free PowerPoint to Video Converter, No Upload",
+        "name": "Ppt to Video — Free PowerPoint to MP4 in Your Browser, No Upload, No Watermark",
         "isPartOf": {
           "@id": "https://ppttovideo.net/#app"
         }
